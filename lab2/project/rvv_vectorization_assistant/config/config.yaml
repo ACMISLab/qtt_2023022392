@@ -1,0 +1,358 @@
+# RVV 向量化助手 - 简化版配置文件
+# 此文件包含简化版模块需要的配置项
+
+# ================================
+# 远程执行配置
+# ================================
+remote_execution:
+  # 是否启用远程执行
+  enabled: true
+
+  # SSH连接配置
+  ssh:
+    host: "172.19.101.29"
+    user: "root"
+    port: 22
+    key_file: "C:/Users/30747/.ssh/id_rsa_milkv"
+    connect_timeout: 30
+
+  # 远程工作目录
+  remote_workspace: "/home/qtt/workspaces/rvv_intrinsics_optimizer"
+
+  # 执行超时配置
+  timeout: 300
+  timeout_multiplier: 2.0  # 远程执行超时倍数（相对于本地）
+
+# ================================
+# 全局目录管理配置
+# ================================
+global:
+  # 基础输出目录
+  output_dir: "${RVV_OUTPUT_DIR:results}"
+
+  # 临时文件目录
+  temp_dir: "${RVV_TEMP_DIR:results/temp}"
+
+  # 日志目录
+  log_dir: "${RVV_LOG_DIR:logs}"
+
+  # 目录管理配置
+  directory_management:
+    auto_create: true
+    permissions: 0o755
+    temp_cleanup:
+      enabled: false
+      max_age_hours: 24
+    naming:
+      include_timestamp: true
+      timestamp_format: "%Y%m%d_%H%M%S"
+
+# ================================
+# 编译器配置
+# ================================
+compiler:
+  # GCC编译器路径
+  gcc_path: "gcc"
+
+  # 编译选项
+  flags:
+    - "-march=rv64imafdcv_zicbom_zicboz_zicntr_zicond_zicsr_zifencei_zihintpause_zihpm_zfh_zfhmin_zca_zcd_zba_zbb_zbc_zbs_zkt_zve32f_zve32x_zve64d_zve64f_zve64x_zvfh_zvfhmin_zvkt_sscofpmf_sstc_svinval_svnapot_svpbmt"
+    - "-O2"
+    - "-lm"
+
+# ================================
+# LLM配置
+# ================================
+llm:
+  # 目录配置
+  directories:
+    data_log_dir: "${global.output_dir}/llm/data_logs"
+    performance_dir: "${global.output_dir}/llm/performance"
+    cache_dir: "${global.temp_dir}/llm/cache"
+    date_based_folders: true
+    module_based_folders: true
+
+  # SiliconFlow API配置
+  base_url: "https://api.siliconflow.cn/v1"
+  # NOTE: do not commit secrets. Provide the key via environment variable.
+  # Windows PowerShell example: $env:SILICONFLOW_API_KEY="sk-..."
+  api_key: "${SILICONFLOW_API_KEY}"
+  model: "Qwen/Qwen2.5-Coder-7B-Instruct"
+  timeout: 300
+  max_retries: 5
+  retry_delay: 3
+  headers: {}
+
+  # LLM 生成参数配置
+  temperature: 0.1
+  max_tokens: 8000
+  top_p: 0.95
+  generation:
+    max_tokens: 8000
+    temperature: 0
+    top_p: 0.95
+
+  # 速率限制配置
+  rate_limit:
+    requests_per_minute: 900
+    tokens_per_minute: 45000
+    request_delay: 0.1
+
+  # 缓存配置
+  cache:
+    enabled: false
+    size_limit: 1000
+    ttl: 3600
+
+  # 性能监控配置
+  performance:
+    enable: true
+    report_interval: 3600
+    alert_thresholds:
+      success_rate: 95.0
+      avg_response_time: 10.0
+      error_rate_max: 5.0
+      token_usage_max: 100000
+
+  # LLM数据记录配置
+  data_logging:
+    enable: true
+    log_dir: "${global.output_dir}/llm/data_logs"
+    save_to_file: true
+    save_content: true
+    date_based_folders: true
+    retention:
+      days: 30
+      auto_cleanup: true
+
+# ================================
+# Prompts配置
+# ================================
+prompts:
+  directories:
+    templates_dir: "prompts/templates"
+    custom_dir: "${global.output_dir}/prompts/custom"
+    cache_dir: "${global.temp_dir}/prompts/cache"
+
+  auto_reload: true
+  validation_enabled: true
+
+# ================================
+# 信息模块配置（简化版）
+# ================================
+info:
+  defaults:
+    rvv_version: "1.0"
+    custom_includes: []
+    compiler_flags: ["-march=rv64gcv_zvfh"]
+
+  extraction:
+    max_function_lines: 500
+    supported_file_types: [".c", ".cpp", ".cc", ".cxx"]
+
+  vectorization_analyzer:
+    compiler:
+      default_type: "gcc"
+      fallback_type: "clang"
+      default_flags:
+        - "-S"
+        - "-march=rv64gcv_zvfh"
+        - "-O3"
+      timeout: 300
+      max_memory: 1024
+
+    analysis:
+      min_vector_instructions: 3
+      vector_instruction_pattern: "^\\s*v\\w+"
+      detailed_analysis: true
+      save_intermediate_files: false
+
+    output:
+      include_compilation_output: false
+      format_assembly_code: true
+      output_dir: "${global.output_dir}/vectorization_analysis"
+      temp_dir: "${global.temp_dir}/vectorization_analysis"
+
+    error_handling:
+      compiler_unavailable_action: "try_fallback"
+      save_compilation_errors: true
+      max_retries: 2
+      retry_delay: 1
+
+# ================================
+# 向量化流程配置（简化版 - 4阶段）
+# ================================
+vectorization:
+  # Whether to run the analysis stage by default (compile/assembly/report).
+  # Experiments and the "full pipeline" should keep this enabled.
+  enable_analysis: true
+
+  # Whether to run performance validation by default.
+  enable_performance_test: true
+
+  # 最大迭代次数
+  max_iterations: 5
+
+  # 目标加速比
+  target_speedup: 1.2
+
+  # 性能 hard gate：语义通过但 speedup < target_speedup 时
+  # - 若仍可迭代：进入性能分析/教训提取并继续迭代（现有机制）
+  # - 若已到达 max_iterations：hard gate=true 则最终失败；否则仅在报告中标记 perf_not_met
+  performance_hard_gate: true
+
+  # 强制优化输出必须使用 RVV intrinsic（至少 1 个 __riscv_* 调用）
+  # 说明：这是“优化能力”测试的硬约束。identity/harness 验证模式应在代码里绕过或关闭该开关。
+  require_rvv_intrinsics: true
+
+  # Checksum 容差
+  checksum_tolerance: 0.00001
+
+  # 每阶段超时时间（秒）
+  timeout_per_stage: 120
+
+  # 是否保存中间结果
+  save_intermediate_results: true
+
+  # 是否启用性能测试
+  enable_performance_test: true
+
+# ================================
+# 验证模块配置（TSVC checksum）
+# ================================
+validation:
+  directories:
+    output_dir: "${global.output_dir}/validation"
+    test_files_dir: "${global.temp_dir}/validation/test_files"
+    compilation_dir: "${global.temp_dir}/validation/compilation"
+    reports_dir: "${global.output_dir}/validation/reports"
+
+  # Checksum 验证配置
+  checksum:
+    # float 类型容差
+    float_tolerance: 0.0001
+    # double 类型容差
+    double_tolerance: 0.00001
+    # half 类型容差
+    half_tolerance: 0.001
+
+  # 性能测试配置
+  performance:
+    # pgvector 自动 harness 的向量长度
+    dim: 65536
+    # 批量 sweep 推荐档位
+    dim_candidates: [1024, 4096, 16384, 65536]
+    # 当 work_items_per_run > 0 时，自动按 dim 计算：
+    # iterations = max(min_iterations, floor(work_items_per_run / dim))
+    work_items_per_run: 10240000
+    # 自动计算 iterations 时的最小值
+    min_iterations: 64
+    # 若需手动固定 iterations，可将 work_items_per_run 设为 0
+    iterations: 10000
+    # 预热运行次数
+    warmup_runs: 2
+    # 测试运行次数
+    test_runs: 5
+    # 测试超时（秒）
+    timeout: 60
+
+  # 编译配置
+  compilation:
+    compiler: "gcc"
+    flags:
+      - "-O3"
+      - "-march=rv64gcv_zvfh"
+      - "-lm"
+    timeout: 120
+
+# ================================
+# 性能迭代优化：perf 指令级归因（可选）
+# ================================
+performance_validation:
+  perf_analysis:
+    # 总开关：仅在语义通过但性能不达标时触发
+    enabled: true
+    # perf record/annotate 超时（秒）
+    timeout_s: 300
+
+    record:
+      events: "cpu-clock"
+      sample_frequency: 1000
+      call_graph: false
+      output_suffix: "perf.data"
+      extra_options: []
+
+    annotate:
+      extra_options: []
+
+    parsing:
+      # 只保留热点占比 > 1% 的指令
+      min_hotspot_percent: 1.0
+      max_hotspots: 30
+      # perf annotate 可能 skid/delay，向前回溯若干行找上一条指令作为上下文
+      prev_context_lines: 5
+
+    # TSVC wrap 模式的 perf 归因专用配置（可选）
+    # 说明：TSVC 验证使用 -Wl,--wrap=sXYZ，将优化函数编译为 `__wrap_sXYZ`，perf annotate 会以该符号为目标。
+    tsvc:
+      # runner 仅执行 __wrap_<kernel> 的次数（用于让 perf 采样有足够样本）
+      perf_runs: 50
+      # 编译时注入 TSVC 宏（用于拉长 kernel 运行时间）
+      iterations: 5000
+      len_1d: 320
+      len_2d: 64
+
+# ================================
+# 知识库配置
+# ================================
+knowledge:
+  vec_opt:
+    enabled: true
+    # 向量化指导模板目录
+    templates_dir: "knowledge/vec_opt/templates"
+  rvv_intrinsics:
+    enabled: true
+
+# ================================
+# 路径配置
+# ================================
+paths:
+  project_root: "."
+  output_dir: "results"
+  log_dir: "logs"
+  prompts_dir: "prompts/templates"
+
+# ================================
+# 日志配置
+# ================================
+logging:
+  level: "INFO"
+  file: "rvv_assistant.log"
+  max_size: 50  # MB
+  backup_count: 3
+
+# ================================
+# 全局RVV版本配置
+# ================================
+rvv_version: "1.0"
+
+# ================================
+# 条件编译配置
+# ================================
+conditional_compilation:
+  # RVV 启用时的编译标志
+  rvv_enabled_flags:
+    - "-march=rv64gcv_zvfh"
+    - "-O3"
+    - "-lm"
+
+  # RVV 禁用时的编译标志
+  rvv_disabled_flags:
+    - "-march=rv64gc"
+    - "-O3"
+    - "-lm"
+
+  # 优化级别
+  optimization_levels:
+    semantic_test: "-O0"
+    performance_test: "-O3"

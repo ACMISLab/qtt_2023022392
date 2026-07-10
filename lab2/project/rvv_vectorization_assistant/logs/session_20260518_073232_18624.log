@@ -1,0 +1,64 @@
+2026-05-18 07:32:32 [INFO] __main__: session log file: logs\session_20260518_073232_18624.log
+2026-05-18 07:32:32 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\大论文工作复现材料\lab2\project\rvv_vectorization_assistant\prompts\templates
+2026-05-18 07:32:32 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-05-18 07:32:32 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 7 个模板
+2026-05-18 07:32:33 [INFO] llm.client: LLM提供商初始化成功: RVVCode
+2026-05-18 07:32:33 [INFO] shared.directory_manager.llm: LLM目录管理器初始化完成，日志目录: results\llm\data_logs
+2026-05-18 07:32:33 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\大论文工作复现材料\lab2\project\rvv_vectorization_assistant\prompts\templates
+2026-05-18 07:32:33 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-05-18 07:32:33 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 7 个模板
+2026-05-18 07:32:33 [INFO] knowledge.vec_opt.mapping_engine: 映射规则加载完成: C:\workspace\大论文工作复现材料\lab2\project\rvv_vectorization_assistant\knowledge\vec_opt\data\mapping_rules.json (规则数=11)
+2026-05-18 07:32:33 [INFO] remote.ssh_executor: SSH执行器初始化完成，会话ID: 54db3340
+2026-05-18 07:32:33 [INFO] remote.ssh_executor: 远程服务器: root@172.19.101.29
+2026-05-18 07:32:33 [INFO] remote.ssh_executor: 远程工作目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_54db3340
+2026-05-18 07:32:33 [INFO] remote.ssh_executor: 测试SSH连接...
+2026-05-18 07:32:33 [INFO] remote.ssh_executor: SSH连接测试成功
+2026-05-18 07:32:33 [INFO] remote.ssh_executor: 设置远程工作环境: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_54db3340
+2026-05-18 07:32:35 [INFO] remote.ssh_executor: 远程工作环境设置完成
+2026-05-18 07:32:35 [INFO] remote.ssh_executor: 远程执行管理器初始化成功
+2026-05-18 07:32:35 [INFO] info.compiler_manager: [COMPILER_MANAGER] 远程执行模式已启用
+2026-05-18 07:32:35 [INFO] info.compiler_manager: 初始化编译器管理器...
+2026-05-18 07:32:36 [INFO] info.compiler_manager: 发现远程可用编译器: gcc (gcc (Bianbu 14.2.0-4ubuntu2~24.04bb1) 14.2.0)
+2026-05-18 07:32:38 [INFO] info.compiler_manager: 发现远程可用编译器: g++ (g++ (Bianbu 14.2.0-4ubuntu2~24.04bb1) 14.2.0)
+2026-05-18 07:32:39 [INFO] info.compiler_manager: 发现远程可用编译器: clang (Bianbu clang version 18.1.8 (11bb4))
+2026-05-18 07:32:40 [INFO] info.compiler_manager: 发现远程可用编译器: clang++ (Bianbu clang version 18.1.8 (11bb4))
+2026-05-18 07:32:40 [INFO] info.compiler_manager: 发现 4 个可用编译器
+2026-05-18 07:32:40 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 初始化完成
+2026-05-18 07:32:40 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 初始化完成
+2026-05-18 07:32:41 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 开始向量化流程: VectorL2SquaredDistance
+2026-05-18 07:32:41 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 执行 ID: vec_20260518_073241_2832
+2026-05-18 07:32:41 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始分析阶段
+2026-05-18 07:32:41 [INFO] info.compiler_manager: 开始编译文件: C:\Users\30747\AppData\Local\Temp\pgvector_tu_VectorL2SquaredDistance_6p4op8zm\VectorL2SquaredDistance.c
+2026-05-18 07:32:41 [INFO] remote.ssh_executor: 设置远程工作环境: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_54db3340
+2026-05-18 07:32:42 [INFO] remote.ssh_executor: 远程工作环境设置完成
+2026-05-18 07:32:46 [INFO] remote.ssh_executor: 成功下载目标文件: VectorL2SquaredDistance_vectorization.s
+2026-05-18 07:32:46 [INFO] info.compiler_manager: 远程编译成功，开始下载汇编文件
+2026-05-18 07:32:46 [INFO] info.compiler_manager: 汇编文件下载成功: C:\Users\30747\AppData\Local\Temp\rvv_ssh_54db3340_coniq0tt\VectorL2SquaredDistance_vectorization.s
+2026-05-18 07:32:46 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 分析完成: 向量化=True, 向量指令数=8
+2026-05-18 07:32:46 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: analysis → optimization
+2026-05-18 07:32:46 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-05-18 07:32:46 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-05-18 07:32:46 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-05-18 07:32:46 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-05-18 07:32:59 [INFO] llm: LLM调用成功，耗时: 12.98秒
+2026-05-18 07:32:59 [WARNING] llm.performance_monitor: 性能告警: 平均响应时间过长: 12.980s
+2026-05-18 07:32:59 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 877
+2026-05-18 07:32:59 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-05-18 07:32:59 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-05-18 07:33:01 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-05-18 07:33:01 [INFO] validation.test_generator: 生成简单测试程序: VectorL2SquaredDistance
+2026-05-18 07:33:01 [INFO] validation.execution_engine: 开始执行测试: VectorL2SquaredDistance
+2026-05-18 07:33:06 [INFO] remote.ssh_executor: 执行远程二进制: tmpg11w8__n
+2026-05-18 07:33:08 [INFO] validation.execution_engine: 开始执行测试: VectorL2SquaredDistance
+2026-05-18 07:33:11 [INFO] remote.ssh_executor: 执行远程二进制: tmpg11w8__n
+2026-05-18 07:33:13 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=True, checksum 匹配=True
+2026-05-18 07:33:14 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → completed
+2026-05-18 07:33:14 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 结果已保存: vectorization_results\vec_20260518_073241_2832_result.json
+2026-05-18 07:33:14 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] vectorization success, 迭代次数: 0, 加速比: 1.68x
+2026-05-18 07:33:14 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_54db3340
+2026-05-18 07:33:15 [INFO] remote.ssh_executor: 清理本地临时目录: C:\Users\30747\AppData\Local\Temp\rvv_ssh_54db3340_coniq0tt
+2026-05-18 07:33:15 [INFO] llm: 正在清理LLMManager资源...
+2026-05-18 07:33:15 [INFO] llm.performance_monitor: 性能监控器定时报告已关闭。
+2026-05-18 07:33:15 [INFO] llm: LLMManager资源清理完成。
+2026-05-18 07:33:15 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_54db3340
+2026-05-18 07:33:17 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_54db3340

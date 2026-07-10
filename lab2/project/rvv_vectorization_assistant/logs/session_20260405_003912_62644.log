@@ -1,0 +1,79 @@
+2026-04-05 00:39:12 [INFO] __main__: session log file: logs\session_20260405_003912_62644.log
+2026-04-05 00:39:12 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\prompts\templates
+2026-04-05 00:39:12 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-04-05 00:39:12 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 7 个模板
+2026-04-05 00:39:12 [INFO] llm.client: LLM提供商初始化成功: rvv_sft_plus_api_20260403_fullrepro
+2026-04-05 00:39:12 [INFO] shared.directory_manager.llm: LLM目录管理器初始化完成，日志目录: results\llm\data_logs
+2026-04-05 00:39:12 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\prompts\templates
+2026-04-05 00:39:12 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-04-05 00:39:12 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 7 个模板
+2026-04-05 00:39:12 [INFO] knowledge.vec_opt.mapping_engine: 映射规则加载完成: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\knowledge\vec_opt\data\mapping_rules.json (规则数=11)
+2026-04-05 00:39:12 [INFO] remote.ssh_executor: SSH执行器初始化完成，会话ID: 1c988eed
+2026-04-05 00:39:12 [INFO] remote.ssh_executor: 远程服务器: root@172.19.101.29
+2026-04-05 00:39:12 [INFO] remote.ssh_executor: 远程工作目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_1c988eed
+2026-04-05 00:39:12 [INFO] remote.ssh_executor: 测试SSH连接...
+2026-04-05 00:39:14 [INFO] remote.ssh_executor: SSH连接测试成功
+2026-04-05 00:39:14 [INFO] remote.ssh_executor: 设置远程工作环境: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_1c988eed
+2026-04-05 00:39:15 [INFO] remote.ssh_executor: 远程工作环境设置完成
+2026-04-05 00:39:15 [INFO] remote.ssh_executor: 远程执行管理器初始化成功
+2026-04-05 00:39:15 [INFO] info.compiler_manager: [COMPILER_MANAGER] 远程执行模式已启用
+2026-04-05 00:39:15 [INFO] info.compiler_manager: 初始化编译器管理器...
+2026-04-05 00:39:17 [INFO] info.compiler_manager: 发现远程可用编译器: gcc (gcc (Bianbu 14.2.0-4ubuntu2~24.04bb1) 14.2.0)
+2026-04-05 00:39:18 [INFO] info.compiler_manager: 发现远程可用编译器: g++ (g++ (Bianbu 14.2.0-4ubuntu2~24.04bb1) 14.2.0)
+2026-04-05 00:39:20 [INFO] info.compiler_manager: 发现远程可用编译器: clang (Bianbu clang version 18.1.8 (11bb4))
+2026-04-05 00:39:21 [INFO] info.compiler_manager: 发现远程可用编译器: clang++ (Bianbu clang version 18.1.8 (11bb4))
+2026-04-05 00:39:21 [INFO] info.compiler_manager: 发现 4 个可用编译器
+2026-04-05 00:39:21 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 初始化完成
+2026-04-05 00:39:21 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 初始化完成
+2026-04-05 00:39:21 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 开始向量化流程: HalfvecSum
+2026-04-05 00:39:21 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 执行 ID: vec_20260405_003921_8912
+2026-04-05 00:39:21 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始分析阶段
+2026-04-05 00:39:21 [INFO] info.compiler_manager: 开始编译文件: C:\Users\30747\AppData\Local\Temp\pgvector_tu_HalfvecSum_w9led0uc\HalfvecSum.c
+2026-04-05 00:39:22 [INFO] remote.ssh_executor: 设置远程工作环境: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_1c988eed
+2026-04-05 00:39:24 [INFO] remote.ssh_executor: 远程工作环境设置完成
+2026-04-05 00:39:26 [INFO] remote.ssh_executor: 成功下载目标文件: HalfvecSum_vectorization.s
+2026-04-05 00:39:26 [INFO] info.compiler_manager: 远程编译成功，开始下载汇编文件
+2026-04-05 00:39:27 [INFO] info.compiler_manager: 汇编文件下载成功: C:\Users\30747\AppData\Local\Temp\rvv_ssh_1c988eed_zcooq0oy\HalfvecSum_vectorization.s
+2026-04-05 00:39:27 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 分析完成: 向量化=True, 向量指令数=7
+2026-04-05 00:39:27 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: analysis → optimization
+2026-04-05 00:39:27 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-04-05 00:39:27 [INFO] llm: LLM调用配置 - 超时: 90秒, 最大重试: 0次
+2026-04-05 00:39:27 [INFO] llm: LLM调用开始 (尝试 1/1)，超时设置: 90秒
+2026-04-05 00:39:29 [INFO] llm: LLM调用成功，耗时: 1.93秒
+2026-04-05 00:39:29 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-04-05 00:39:29 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-05 00:39:29 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-05 00:39:33 [INFO] llm: LLM调用成功，耗时: 3.71秒
+2026-04-05 00:39:33 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 714
+2026-04-05 00:39:33 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-04-05 00:39:33 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-05 00:39:35 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-05 00:39:35 [INFO] validation.test_generator: 生成简单测试程序: HalfvecSum
+2026-04-05 00:39:35 [INFO] validation.execution_engine: 开始执行测试: HalfvecSum
+2026-04-05 00:39:41 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-05 00:39:43 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-05 00:39:43 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-05 00:39:43 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-05 00:39:43 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-05 00:39:43 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-05 00:39:43 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-05 00:39:48 [INFO] llm: LLM调用成功，耗时: 4.46秒
+2026-04-05 00:39:48 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-05 00:39:48 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-05 00:39:48 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-05 00:39:48 [INFO] validation.test_generator: 生成简单测试程序: HalfvecSum
+2026-04-05 00:39:48 [INFO] validation.execution_engine: 开始执行测试: HalfvecSum
+2026-04-05 00:39:54 [INFO] remote.ssh_executor: 执行远程二进制: tmpqeo059fj
+2026-04-05 00:39:56 [INFO] validation.execution_engine: 开始执行测试: HalfvecSum
+2026-04-05 00:40:00 [INFO] remote.ssh_executor: 执行远程二进制: tmpqeo059fj
+2026-04-05 00:40:03 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=True, checksum 匹配=True
+2026-04-05 00:40:04 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → completed
+2026-04-05 00:40:04 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 结果已保存: vectorization_results\vec_20260405_003921_8912_result.json
+2026-04-05 00:40:04 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] vectorization success, 迭代次数: 0, 加速比: 5.74x
+2026-04-05 00:40:04 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_1c988eed
+2026-04-05 00:40:06 [INFO] remote.ssh_executor: 清理本地临时目录: C:\Users\30747\AppData\Local\Temp\rvv_ssh_1c988eed_zcooq0oy
+2026-04-05 00:40:06 [INFO] llm: 正在清理LLMManager资源...
+2026-04-05 00:40:06 [INFO] llm.performance_monitor: 性能监控器定时报告已关闭。
+2026-04-05 00:40:06 [INFO] llm: LLMManager资源清理完成。
+2026-04-05 00:40:06 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_1c988eed
+2026-04-05 00:40:08 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_1c988eed

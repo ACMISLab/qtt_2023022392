@@ -1,0 +1,4 @@
+Warning:
+UID switch overriding SYSTEM
+[ perf record: Woken up 2 times to write data ]
+[ perf record: Captured and wrote 1.072 MB /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_hnsw_c1/perf_record_hnsw_1_sift-128-euclidean.csv_20260515_152747.data (27629 samples) ]

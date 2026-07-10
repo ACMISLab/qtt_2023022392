@@ -1,0 +1,66 @@
+2026-04-05 03:46:45 [INFO] __main__: session log file: logs\session_20260405_034645_63808.log
+2026-04-05 03:46:45 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\prompts\templates
+2026-04-05 03:46:45 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-04-05 03:46:45 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 7 个模板
+2026-04-05 03:46:45 [INFO] llm.client: LLM提供商初始化成功: rvv_sft_plus_api_20260403_fullrepro
+2026-04-05 03:46:45 [INFO] shared.directory_manager.llm: LLM目录管理器初始化完成，日志目录: results\llm\data_logs
+2026-04-05 03:46:45 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\prompts\templates
+2026-04-05 03:46:45 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-04-05 03:46:45 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 7 个模板
+2026-04-05 03:46:45 [INFO] knowledge.vec_opt.mapping_engine: 映射规则加载完成: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\knowledge\vec_opt\data\mapping_rules.json (规则数=11)
+2026-04-05 03:46:45 [INFO] remote.ssh_executor: SSH执行器初始化完成，会话ID: cf6956be
+2026-04-05 03:46:45 [INFO] remote.ssh_executor: 远程服务器: root@172.19.101.29
+2026-04-05 03:46:45 [INFO] remote.ssh_executor: 远程工作目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_cf6956be
+2026-04-05 03:46:45 [INFO] remote.ssh_executor: 测试SSH连接...
+2026-04-05 03:46:47 [INFO] remote.ssh_executor: SSH连接测试成功
+2026-04-05 03:46:47 [INFO] remote.ssh_executor: 设置远程工作环境: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_cf6956be
+2026-04-05 03:46:49 [INFO] remote.ssh_executor: 远程工作环境设置完成
+2026-04-05 03:46:49 [INFO] remote.ssh_executor: 远程执行管理器初始化成功
+2026-04-05 03:46:49 [INFO] info.compiler_manager: [COMPILER_MANAGER] 远程执行模式已启用
+2026-04-05 03:46:49 [INFO] info.compiler_manager: 初始化编译器管理器...
+2026-04-05 03:46:50 [INFO] info.compiler_manager: 发现远程可用编译器: gcc (gcc (Bianbu 14.2.0-4ubuntu2~24.04bb1) 14.2.0)
+2026-04-05 03:46:52 [INFO] info.compiler_manager: 发现远程可用编译器: g++ (g++ (Bianbu 14.2.0-4ubuntu2~24.04bb1) 14.2.0)
+2026-04-05 03:46:53 [INFO] info.compiler_manager: 发现远程可用编译器: clang (Bianbu clang version 18.1.8 (11bb4))
+2026-04-05 03:46:55 [INFO] info.compiler_manager: 发现远程可用编译器: clang++ (Bianbu clang version 18.1.8 (11bb4))
+2026-04-05 03:46:55 [INFO] info.compiler_manager: 发现 4 个可用编译器
+2026-04-05 03:46:55 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 初始化完成
+2026-04-05 03:46:55 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 初始化完成
+2026-04-05 03:46:55 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 开始向量化流程: VectorMax
+2026-04-05 03:46:55 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 执行 ID: vec_20260405_034655_8592
+2026-04-05 03:46:55 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始分析阶段
+2026-04-05 03:46:55 [INFO] info.compiler_manager: 开始编译文件: C:\Users\30747\AppData\Local\Temp\pgvector_tu_VectorMax_jtc6eotx\VectorMax.c
+2026-04-05 03:46:56 [INFO] remote.ssh_executor: 设置远程工作环境: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_cf6956be
+2026-04-05 03:46:58 [INFO] remote.ssh_executor: 远程工作环境设置完成
+2026-04-05 03:47:00 [INFO] remote.ssh_executor: 成功下载目标文件: VectorMax_vectorization.s
+2026-04-05 03:47:00 [INFO] info.compiler_manager: 远程编译成功，开始下载汇编文件
+2026-04-05 03:47:01 [INFO] info.compiler_manager: 汇编文件下载成功: C:\Users\30747\AppData\Local\Temp\rvv_ssh_cf6956be_k5h4bcu4\VectorMax_vectorization.s
+2026-04-05 03:47:01 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 分析完成: 向量化=False, 向量指令数=0
+2026-04-05 03:47:01 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: analysis → optimization
+2026-04-05 03:47:01 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-04-05 03:47:01 [INFO] llm: LLM调用配置 - 超时: 90秒, 最大重试: 0次
+2026-04-05 03:47:01 [INFO] llm: LLM调用开始 (尝试 1/1)，超时设置: 90秒
+2026-04-05 03:47:03 [INFO] llm: LLM调用成功，耗时: 1.95秒
+2026-04-05 03:47:03 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-04-05 03:47:03 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-05 03:47:03 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-05 03:47:06 [INFO] llm: LLM调用成功，耗时: 3.34秒
+2026-04-05 03:47:06 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 659
+2026-04-05 03:47:06 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-04-05 03:47:06 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-05 03:47:09 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-05 03:47:09 [INFO] validation.test_generator: 生成简单测试程序: VectorMax
+2026-04-05 03:47:09 [INFO] validation.execution_engine: 开始执行测试: VectorMax
+2026-04-05 03:47:16 [INFO] remote.ssh_executor: 执行远程二进制: tmpz2oh2e9x
+2026-04-05 03:47:18 [INFO] validation.execution_engine: 开始执行测试: VectorMax
+2026-04-05 03:47:23 [INFO] remote.ssh_executor: 执行远程二进制: tmpz2oh2e9x
+2026-04-05 03:47:26 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=True, checksum 匹配=True
+2026-04-05 03:47:28 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → completed
+2026-04-05 03:47:28 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 结果已保存: vectorization_results\vec_20260405_034655_8592_result.json
+2026-04-05 03:47:28 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] vectorization success, 迭代次数: 0, 加速比: 6.25x
+2026-04-05 03:47:28 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_cf6956be
+2026-04-05 03:47:29 [INFO] remote.ssh_executor: 清理本地临时目录: C:\Users\30747\AppData\Local\Temp\rvv_ssh_cf6956be_k5h4bcu4
+2026-04-05 03:47:29 [INFO] llm: 正在清理LLMManager资源...
+2026-04-05 03:47:29 [INFO] llm.performance_monitor: 性能监控器定时报告已关闭。
+2026-04-05 03:47:29 [INFO] llm: LLMManager资源清理完成。
+2026-04-05 03:47:29 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_cf6956be
+2026-04-05 03:47:32 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_cf6956be

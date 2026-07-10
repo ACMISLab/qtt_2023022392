@@ -1,0 +1,1 @@
+DEMO_RESULT case=masked_affine_sum status=pass ref_ns=185482.596 opt_ns=65785.574 speedup=2.819503 checksum_ref=437932.031 checksum_opt=437931.625 max_abs_error=0.40625

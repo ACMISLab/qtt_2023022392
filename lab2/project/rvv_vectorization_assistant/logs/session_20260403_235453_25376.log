@@ -1,0 +1,514 @@
+2026-04-03 23:54:53 [INFO] __main__: session log file: logs\session_20260403_235453_25376.log
+2026-04-03 23:54:54 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\prompts\templates
+2026-04-03 23:54:54 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-04-03 23:54:54 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 6 个模板
+2026-04-03 23:54:54 [INFO] llm.client: LLM提供商初始化成功: rvv_sft_plus_api_20260403_fullrepro
+2026-04-03 23:54:54 [INFO] shared.directory_manager.llm: LLM目录管理器初始化完成，日志目录: results\llm\data_logs
+2026-04-03 23:54:54 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\prompts\templates
+2026-04-03 23:54:54 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-04-03 23:54:54 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 6 个模板
+2026-04-03 23:54:54 [INFO] knowledge.vec_opt.mapping_engine: 映射规则加载完成: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\knowledge\vec_opt\data\mapping_rules.json (规则数=11)
+2026-04-03 23:54:54 [INFO] remote.ssh_executor: SSH执行器初始化完成，会话ID: 1b95586b
+2026-04-03 23:54:54 [INFO] remote.ssh_executor: 远程服务器: root@172.19.101.29
+2026-04-03 23:54:54 [INFO] remote.ssh_executor: 远程工作目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_1b95586b
+2026-04-03 23:54:54 [INFO] remote.ssh_executor: 测试SSH连接...
+2026-04-03 23:54:55 [INFO] remote.ssh_executor: SSH连接测试成功
+2026-04-03 23:54:55 [INFO] remote.ssh_executor: 设置远程工作环境: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_1b95586b
+2026-04-03 23:54:56 [INFO] remote.ssh_executor: 远程工作环境设置完成
+2026-04-03 23:54:56 [INFO] remote.ssh_executor: 远程执行管理器初始化成功
+2026-04-03 23:54:56 [INFO] info.compiler_manager: [COMPILER_MANAGER] 远程执行模式已启用
+2026-04-03 23:54:56 [INFO] info.compiler_manager: 初始化编译器管理器...
+2026-04-03 23:54:57 [INFO] info.compiler_manager: 发现远程可用编译器: gcc (gcc (Bianbu 14.2.0-4ubuntu2~24.04bb1) 14.2.0)
+2026-04-03 23:54:58 [INFO] info.compiler_manager: 发现远程可用编译器: g++ (g++ (Bianbu 14.2.0-4ubuntu2~24.04bb1) 14.2.0)
+2026-04-03 23:55:01 [INFO] info.compiler_manager: 发现远程可用编译器: clang (Bianbu clang version 18.1.8 (11bb4))
+2026-04-03 23:55:02 [INFO] info.compiler_manager: 发现远程可用编译器: clang++ (Bianbu clang version 18.1.8 (11bb4))
+2026-04-03 23:55:02 [INFO] info.compiler_manager: 发现 4 个可用编译器
+2026-04-03 23:55:02 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 初始化完成
+2026-04-03 23:55:02 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 初始化完成
+2026-04-03 23:55:02 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 开始向量化流程: BitHammingDistanceDefault
+2026-04-03 23:55:02 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 执行 ID: vec_20260403_235502_7152
+2026-04-03 23:55:02 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始分析阶段
+2026-04-03 23:55:02 [INFO] info.compiler_manager: 开始编译文件: C:\Users\30747\AppData\Local\Temp\pgvector_tu_BitHammingDistanceDefault_g1n7g4_1\BitHammingDistanceDefault.c
+2026-04-03 23:55:03 [INFO] remote.ssh_executor: 设置远程工作环境: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_1b95586b
+2026-04-03 23:55:05 [INFO] remote.ssh_executor: 远程工作环境设置完成
+2026-04-03 23:55:09 [INFO] remote.ssh_executor: 成功下载目标文件: BitHammingDistanceDefault_vectorization.s
+2026-04-03 23:55:09 [INFO] info.compiler_manager: 远程编译成功，开始下载汇编文件
+2026-04-03 23:55:10 [INFO] info.compiler_manager: 汇编文件下载成功: C:\Users\30747\AppData\Local\Temp\rvv_ssh_1b95586b_6v1w9z2y\BitHammingDistanceDefault_vectorization.s
+2026-04-03 23:55:10 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 分析完成: 向量化=True, 向量指令数=22
+2026-04-03 23:55:10 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: analysis → optimization
+2026-04-03 23:55:10 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-04-03 23:55:10 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-04-03 23:55:10 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:55:10 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:55:22 [INFO] llm: LLM调用成功，耗时: 11.44秒
+2026-04-03 23:55:22 [WARNING] llm.performance_monitor: 性能告警: 平均响应时间过长: 11.442s
+2026-04-03 23:55:22 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 1748
+2026-04-03 23:55:22 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-04-03 23:55:22 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-03 23:55:24 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-03 23:55:24 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-03 23:55:24 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-03 23:55:26 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-03 23:55:26 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:55:26 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:55:37 [INFO] llm: LLM调用成功，耗时: 11.81秒
+2026-04-03 23:55:38 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-03 23:55:38 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-03 23:55:38 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-03 23:55:38 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-03 23:55:38 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-03 23:55:39 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-03 23:55:39 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:55:39 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:55:52 [INFO] llm: LLM调用成功，耗时: 12.90秒
+2026-04-03 23:55:52 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-03 23:55:52 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-03 23:55:52 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-03 23:55:52 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-03 23:55:52 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-03 23:55:52 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → lesson_extraction
+2026-04-03 23:55:52 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-04-03 23:55:52 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-04-03 23:55:52 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:55:52 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:55:54 [INFO] llm: LLM调用成功，耗时: 2.29秒
+2026-04-03 23:55:54 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 1
+2026-04-03 23:55:54 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 1 次迭代
+2026-04-03 23:55:54 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-04-03 23:55:54 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-04-03 23:55:54 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-04-03 23:55:54 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:55:54 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:56:04 [INFO] llm: LLM调用成功，耗时: 10.12秒
+2026-04-03 23:56:04 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 1579
+2026-04-03 23:56:04 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-04-03 23:56:04 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-03 23:56:04 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-03 23:56:04 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-03 23:56:04 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-03 23:56:05 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-03 23:56:05 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:56:05 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:56:17 [INFO] llm: LLM调用成功，耗时: 11.99秒
+2026-04-03 23:56:17 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-03 23:56:17 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-03 23:56:17 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-03 23:56:17 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-03 23:56:17 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-03 23:56:18 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-03 23:56:18 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:56:18 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:56:30 [INFO] llm: LLM调用成功，耗时: 11.33秒
+2026-04-03 23:56:30 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-03 23:56:30 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-03 23:56:30 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-03 23:56:30 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-03 23:56:30 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-03 23:56:30 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → lesson_extraction
+2026-04-03 23:56:30 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-04-03 23:56:30 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-04-03 23:56:30 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:56:30 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:56:32 [INFO] llm: LLM调用成功，耗时: 2.31秒
+2026-04-03 23:56:32 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 2
+2026-04-03 23:56:32 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 2 次迭代
+2026-04-03 23:56:32 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-04-03 23:56:32 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-04-03 23:56:32 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-04-03 23:56:32 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:56:32 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:56:45 [INFO] llm: LLM调用成功，耗时: 12.59秒
+2026-04-03 23:56:45 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 1579
+2026-04-03 23:56:45 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-04-03 23:56:45 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-03 23:56:45 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-03 23:56:45 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-03 23:56:45 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-03 23:56:46 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-03 23:56:46 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:56:46 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:56:58 [INFO] llm: LLM调用成功，耗时: 12.66秒
+2026-04-03 23:56:58 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-03 23:56:58 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-03 23:56:58 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-03 23:56:58 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-03 23:56:58 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-03 23:56:59 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-03 23:56:59 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:56:59 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:57:12 [INFO] llm: LLM调用成功，耗时: 12.64秒
+2026-04-03 23:57:12 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-03 23:57:12 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-03 23:57:12 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-03 23:57:12 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-03 23:57:12 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-03 23:57:12 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → lesson_extraction
+2026-04-03 23:57:12 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-04-03 23:57:12 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-04-03 23:57:12 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:57:12 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:57:14 [INFO] llm: LLM调用成功，耗时: 1.95秒
+2026-04-03 23:57:14 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 3
+2026-04-03 23:57:14 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 3 次迭代
+2026-04-03 23:57:14 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-04-03 23:57:14 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-04-03 23:57:14 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-04-03 23:57:14 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:57:14 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:57:48 [INFO] llm: LLM调用成功，耗时: 34.05秒
+2026-04-03 23:57:48 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 3884
+2026-04-03 23:57:48 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-04-03 23:57:48 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-03 23:57:48 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-03 23:57:48 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-03 23:57:48 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-03 23:57:54 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-03 23:57:55 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-03 23:57:55 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-03 23:57:55 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-03 23:57:57 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-03 23:57:57 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:57:57 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:58:30 [INFO] llm: LLM调用成功，耗时: 32.74秒
+2026-04-03 23:58:30 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-03 23:58:30 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-03 23:58:30 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-03 23:58:30 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-03 23:58:30 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-03 23:58:36 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-03 23:58:37 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-03 23:58:37 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-03 23:58:37 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-03 23:58:41 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-03 23:58:41 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:58:41 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:59:12 [INFO] llm: LLM调用成功，耗时: 31.67秒
+2026-04-03 23:59:12 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-03 23:59:12 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-03 23:59:12 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-03 23:59:12 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-03 23:59:12 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-03 23:59:17 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-03 23:59:19 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-03 23:59:19 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-03 23:59:19 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-03 23:59:19 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → lesson_extraction
+2026-04-03 23:59:19 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-04-03 23:59:19 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-04-03 23:59:19 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:59:19 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:59:21 [INFO] llm: LLM调用成功，耗时: 2.71秒
+2026-04-03 23:59:21 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 4
+2026-04-03 23:59:21 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 4 次迭代
+2026-04-03 23:59:21 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-04-03 23:59:21 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-04-03 23:59:21 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-04-03 23:59:21 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:59:21 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:59:33 [INFO] llm: LLM调用成功，耗时: 11.33秒
+2026-04-03 23:59:33 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 1296
+2026-04-03 23:59:33 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-04-03 23:59:33 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-03 23:59:33 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-03 23:59:33 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-03 23:59:33 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-03 23:59:34 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-03 23:59:34 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:59:34 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-03 23:59:44 [INFO] llm: LLM调用成功，耗时: 9.95秒
+2026-04-03 23:59:44 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-03 23:59:44 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-03 23:59:44 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-03 23:59:44 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-03 23:59:44 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-03 23:59:49 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-03 23:59:50 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-03 23:59:50 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-03 23:59:50 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-03 23:59:52 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-03 23:59:52 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-03 23:59:52 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:00:03 [INFO] llm: LLM调用成功，耗时: 10.85秒
+2026-04-04 00:00:03 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-04 00:00:03 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:00:03 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-04 00:00:03 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-04 00:00:03 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-04 00:00:08 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-04 00:00:09 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:00:09 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:00:09 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:00:09 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → lesson_extraction
+2026-04-04 00:00:09 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-04-04 00:00:09 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-04-04 00:00:09 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:00:09 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:00:12 [INFO] llm: LLM调用成功，耗时: 2.81秒
+2026-04-04 00:00:12 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 5
+2026-04-04 00:00:12 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 5 次迭代
+2026-04-04 00:00:12 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-04-04 00:00:12 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-04-04 00:00:12 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-04-04 00:00:12 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:00:12 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:00:22 [INFO] llm: LLM调用成功，耗时: 10.11秒
+2026-04-04 00:00:22 [WARNING] llm.performance_monitor: 性能告警: 平均响应时间过长: 12.392s
+2026-04-04 00:00:22 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 1173
+2026-04-04 00:00:22 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-04-04 00:00:22 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:00:22 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-04 00:00:22 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-04 00:00:22 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-04 00:00:28 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-04 00:00:29 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:00:29 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:00:29 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:00:32 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-04 00:00:32 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:00:32 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:00:41 [INFO] llm: LLM调用成功，耗时: 8.61秒
+2026-04-04 00:00:41 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-04 00:00:41 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:00:41 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-04 00:00:41 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-04 00:00:41 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-04 00:00:46 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-04 00:00:48 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:00:48 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:00:48 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:00:50 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-04 00:00:50 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:00:50 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:00:59 [INFO] llm: LLM调用成功，耗时: 8.54秒
+2026-04-04 00:00:59 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-04 00:00:59 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:00:59 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-04 00:00:59 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-04 00:00:59 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-04 00:01:03 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-04 00:01:04 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:01:04 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:01:04 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:01:04 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → lesson_extraction
+2026-04-04 00:01:04 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-04-04 00:01:04 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-04-04 00:01:04 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:01:04 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:01:06 [INFO] llm: LLM调用成功，耗时: 2.18秒
+2026-04-04 00:01:06 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 6
+2026-04-04 00:01:06 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 6 次迭代
+2026-04-04 00:01:06 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-04-04 00:01:06 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-04-04 00:01:06 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-04-04 00:01:06 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:01:06 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:01:16 [INFO] llm: LLM调用成功，耗时: 9.84秒
+2026-04-04 00:01:16 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 1144
+2026-04-04 00:01:16 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-04-04 00:01:16 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:01:16 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:01:16 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:01:16 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:01:17 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-04 00:01:17 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:01:17 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:01:26 [INFO] llm: LLM调用成功，耗时: 9.57秒
+2026-04-04 00:01:26 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-04 00:01:26 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:01:26 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-04 00:01:26 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-04 00:01:26 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-04 00:01:30 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-04 00:01:31 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:01:31 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:01:31 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:01:33 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-04 00:01:33 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:01:33 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:01:41 [INFO] llm: LLM调用成功，耗时: 8.88秒
+2026-04-04 00:01:41 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-04 00:01:41 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:01:41 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-04 00:01:41 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-04 00:01:41 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-04 00:01:48 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-04 00:01:49 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:01:49 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:01:49 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:01:49 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → lesson_extraction
+2026-04-04 00:01:49 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-04-04 00:01:49 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-04-04 00:01:49 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:01:49 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:01:52 [INFO] llm: LLM调用成功，耗时: 3.00秒
+2026-04-04 00:01:52 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 7
+2026-04-04 00:01:52 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 7 次迭代
+2026-04-04 00:01:52 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-04-04 00:01:52 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-04-04 00:01:52 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-04-04 00:01:52 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:01:52 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:02:00 [INFO] llm: LLM调用成功，耗时: 8.76秒
+2026-04-04 00:02:00 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 1173
+2026-04-04 00:02:00 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-04-04 00:02:00 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:02:00 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-04 00:02:00 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-04 00:02:00 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-04 00:02:06 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-04 00:02:08 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:02:08 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:02:08 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:02:10 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-04 00:02:10 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:02:10 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:02:16 [INFO] llm: LLM调用成功，耗时: 5.67秒
+2026-04-04 00:02:16 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-04 00:02:16 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:02:16 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-04 00:02:16 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-04 00:02:16 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-04 00:02:22 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-04 00:02:24 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:02:24 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:02:24 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:02:27 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-04 00:02:27 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:02:27 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:02:32 [INFO] llm: LLM调用成功，耗时: 5.62秒
+2026-04-04 00:02:32 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-04 00:02:32 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:02:32 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-04 00:02:32 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-04 00:02:32 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-04 00:02:39 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-04 00:02:40 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:02:40 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:02:40 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:02:40 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → lesson_extraction
+2026-04-04 00:02:40 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-04-04 00:02:40 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-04-04 00:02:40 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:02:40 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:02:41 [INFO] llm: LLM调用成功，耗时: 1.77秒
+2026-04-04 00:02:42 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 8
+2026-04-04 00:02:42 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 8 次迭代
+2026-04-04 00:02:42 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-04-04 00:02:42 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-04-04 00:02:42 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-04-04 00:02:42 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:02:42 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:02:51 [INFO] llm: LLM调用成功，耗时: 9.63秒
+2026-04-04 00:02:51 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 1144
+2026-04-04 00:02:51 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-04-04 00:02:51 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:02:51 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:02:51 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:02:51 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:02:52 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-04 00:02:52 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:02:52 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:03:00 [INFO] llm: LLM调用成功，耗时: 7.64秒
+2026-04-04 00:03:00 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-04 00:03:00 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:03:00 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-04 00:03:00 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-04 00:03:00 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-04 00:03:06 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-04 00:03:07 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:03:07 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:03:07 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:03:09 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-04 00:03:09 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:03:09 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:03:18 [INFO] llm: LLM调用成功，耗时: 9.14秒
+2026-04-04 00:03:18 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-04 00:03:18 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:03:18 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-04 00:03:18 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-04 00:03:18 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-04 00:03:24 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-04 00:03:26 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:03:26 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:03:26 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:03:26 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → lesson_extraction
+2026-04-04 00:03:26 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-04-04 00:03:26 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-04-04 00:03:26 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:03:26 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:03:28 [INFO] llm: LLM调用成功，耗时: 2.39秒
+2026-04-04 00:03:28 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 9
+2026-04-04 00:03:28 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 9 次迭代
+2026-04-04 00:03:28 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-04-04 00:03:28 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-04-04 00:03:28 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-04-04 00:03:28 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:03:28 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:03:34 [INFO] llm: LLM调用成功，耗时: 6.11秒
+2026-04-04 00:03:34 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 1173
+2026-04-04 00:03:34 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-04-04 00:03:34 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:03:34 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-04 00:03:34 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-04 00:03:34 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-04 00:03:40 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-04 00:03:42 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:03:42 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:03:42 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:03:45 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-04 00:03:45 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:03:45 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:03:53 [INFO] llm: LLM调用成功，耗时: 7.92秒
+2026-04-04 00:03:53 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-04 00:03:53 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:03:53 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-04 00:03:53 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-04 00:03:53 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-04 00:03:58 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-04 00:04:00 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:04:00 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:04:00 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:04:03 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 修复编译错误
+2026-04-04 00:04:03 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:04:03 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:04:11 [INFO] llm: LLM调用成功，耗时: 7.99秒
+2026-04-04 00:04:11 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → validation
+2026-04-04 00:04:11 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:04:11 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-04 00:04:11 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-04 00:04:11 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-04 00:04:16 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-04 00:04:16 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 编译失败，进入编译修复阶段
+2026-04-04 00:04:16 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → compile_error_analysis
+2026-04-04 00:04:16 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始编译失败分析/修复阶段
+2026-04-04 00:04:16 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: compile_error_analysis → lesson_extraction
+2026-04-04 00:04:16 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-04-04 00:04:16 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-04-04 00:04:16 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:04:16 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:04:19 [INFO] llm: LLM调用成功，耗时: 2.31秒
+2026-04-04 00:04:19 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 10
+2026-04-04 00:04:19 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 10 次迭代
+2026-04-04 00:04:19 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-04-04 00:04:19 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-04-04 00:04:19 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-04-04 00:04:19 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-04-04 00:04:19 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-04-04 00:04:28 [INFO] llm: LLM调用成功，耗时: 9.02秒
+2026-04-04 00:04:28 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 1143
+2026-04-04 00:04:28 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-04-04 00:04:28 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-04-04 00:04:28 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-04-04 00:04:28 [INFO] validation.test_generator: 生成简单测试程序: BitHammingDistanceDefault
+2026-04-04 00:04:28 [INFO] validation.execution_engine: 开始执行测试: BitHammingDistanceDefault
+2026-04-04 00:04:35 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=False, checksum 匹配=N/A
+2026-04-04 00:04:37 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → error
+2026-04-04 00:04:37 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 结果已保存: vectorization_results\vec_20260403_235502_7152_result.json
+2026-04-04 00:04:37 [ERROR] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] vectorization failed: 阶段 validation 失败: 编译失败
+2026-04-04 00:04:37 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_1b95586b
+2026-04-04 00:04:39 [INFO] remote.ssh_executor: 清理本地临时目录: C:\Users\30747\AppData\Local\Temp\rvv_ssh_1b95586b_6v1w9z2y
+2026-04-04 00:04:39 [INFO] llm: 正在清理LLMManager资源...
+2026-04-04 00:04:39 [INFO] llm.performance_monitor: 性能监控器定时报告已关闭。
+2026-04-04 00:04:39 [INFO] llm: LLMManager资源清理完成。
+2026-04-04 00:04:39 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_1b95586b
+2026-04-04 00:04:40 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_1b95586b

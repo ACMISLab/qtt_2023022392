@@ -1,0 +1,5 @@
+﻿dataset,index_type,concurrency,run_type,total_execution_time_s,query_execution_time_s,throughput_qps,source_file
+sift-128-euclidean,HNSW,1,normal,60.014,59.441,43.073,chapter3_physical_sift_full_20260515_110156/aggregate_results.csv
+sift-128-euclidean,HNSW,1,record,60.014,59.435,42.177,chapter3_physical_sift_full_20260515_110156/aggregate_results.csv
+sift-128-euclidean,IVF_FLAT,1,normal,60.027,59.795,16.383,chapter3_physical_sift_full_20260515_110156/aggregate_results.csv
+sift-128-euclidean,IVF_FLAT,1,record,60.036,59.807,16.114,chapter3_physical_sift_full_20260515_110156/aggregate_results.csv

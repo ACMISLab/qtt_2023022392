@@ -1,0 +1,4 @@
+- Purpose: RVV (RISC-V Vector) vectorization/optimization assistant for C kernels, especially pgvector basic compute functions and TSVC kernels. It analyzes vectorization/compiler output, proposes RVV-oriented code via prompts/LLM + knowledge bases, and validates semantic correctness and performance iteratively.
+- Tech stack: Python project with prompt templates in TOML/Jinja2, orchestration under `orchestration/`, validation under `validation/`, knowledge under `knowledge/`, CLI entrypoint `main.py`.
+- Key structure: `main.py`, `orchestration/`, `prompts/`, `llm/`, `validation/`, `tools/`, `config/`, `docs/agent/`, `results/`, `logs/`.
+- Outputs: logs in `logs/session_<timestamp>_<pid>.log`, run artifacts in `results/run_artifacts/<run_id>/report.md`.

@@ -1,0 +1,1 @@
+DEMO_RESULT case=stencil3_energy status=pass ref_ns=93788.617 opt_ns=24296.771 speedup=3.860127 checksum_ref=45641.3125 checksum_opt=45641.2852 max_abs_error=0.02734375

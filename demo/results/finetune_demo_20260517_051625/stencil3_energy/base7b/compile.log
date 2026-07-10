@@ -1,0 +1,45 @@
+stencil3_energy_base7b.c: In function ‘target_stencil3_energy’:
+stencil3_energy_base7b.c:82:20: error: implicit declaration of function ‘__riscv_vsetvl_e32m128’; did you mean ‘__riscv_vsetvl_e32m8’? [-Wimplicit-function-declaration]
+   82 |     size_t vlmax = __riscv_vsetvl_e32m128(n - 2);
+      |                    ^~~~~~~~~~~~~~~~~~~~~~
+      |                    __riscv_vsetvl_e32m8
+stencil3_energy_base7b.c:83:5: error: unknown type name ‘vfloat32m128_t’; did you mean ‘vfloat32m1x8_t’?
+   83 |     vfloat32m128_t vin0 = __riscv_vle32_v_f32m128(in + 1, vlmax);
+      |     ^~~~~~~~~~~~~~
+      |     vfloat32m1x8_t
+stencil3_energy_base7b.c:83:27: error: implicit declaration of function ‘__riscv_vle32_v_f32m128’; did you mean ‘__riscv_vle32_v_f32m1_m’? [-Wimplicit-function-declaration]
+   83 |     vfloat32m128_t vin0 = __riscv_vle32_v_f32m128(in + 1, vlmax);
+      |                           ^~~~~~~~~~~~~~~~~~~~~~~
+      |                           __riscv_vle32_v_f32m1_m
+stencil3_energy_base7b.c:84:5: error: unknown type name ‘vfloat32m128_t’; did you mean ‘vfloat32m1x8_t’?
+   84 |     vfloat32m128_t vin1 = __riscv_vle32_v_f32m128(in + 2, vlmax);
+      |     ^~~~~~~~~~~~~~
+      |     vfloat32m1x8_t
+stencil3_energy_base7b.c:85:5: error: unknown type name ‘vfloat32m128_t’; did you mean ‘vfloat32m1x8_t’?
+   85 |     vfloat32m128_t vout = __riscv_vmacc_vv_f32m128(vin0, vin1, __riscv_vsll_vx_f32m128(vin0, 2), vlmax);
+      |     ^~~~~~~~~~~~~~
+      |     vfloat32m1x8_t
+stencil3_energy_base7b.c:85:27: error: implicit declaration of function ‘__riscv_vmacc_vv_f32m128’; did you mean ‘__riscv_vfmacc_vv_f32m1_m’? [-Wimplicit-function-declaration]
+   85 |     vfloat32m128_t vout = __riscv_vmacc_vv_f32m128(vin0, vin1, __riscv_vsll_vx_f32m128(vin0, 2), vlmax);
+      |                           ^~~~~~~~~~~~~~~~~~~~~~~~
+      |                           __riscv_vfmacc_vv_f32m1_m
+stencil3_energy_base7b.c:85:64: error: implicit declaration of function ‘__riscv_vsll_vx_f32m128’; did you mean ‘__riscv_vsll_vx_u32m1_m’? [-Wimplicit-function-declaration]
+   85 |     vfloat32m128_t vout = __riscv_vmacc_vv_f32m128(vin0, vin1, __riscv_vsll_vx_f32m128(vin0, 2), vlmax);
+      |                                                                ^~~~~~~~~~~~~~~~~~~~~~~
+      |                                                                __riscv_vsll_vx_u32m1_m
+stencil3_energy_base7b.c:86:12: error: implicit declaration of function ‘__riscv_vsub_vv_f32m128’; did you mean ‘__riscv_vfsub_vv_f32m1_m’? [-Wimplicit-function-declaration]
+   86 |     vout = __riscv_vsub_vv_f32m128(vout, __riscv_vsrl_vx_f32m128(vin1, 2), vlmax);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~
+      |            __riscv_vfsub_vv_f32m1_m
+stencil3_energy_base7b.c:86:42: error: implicit declaration of function ‘__riscv_vsrl_vx_f32m128’; did you mean ‘__riscv_vsrl_vx_u32m1_m’? [-Wimplicit-function-declaration]
+   86 |     vout = __riscv_vsub_vv_f32m128(vout, __riscv_vsrl_vx_f32m128(vin1, 2), vlmax);
+      |                                          ^~~~~~~~~~~~~~~~~~~~~~~
+      |                                          __riscv_vsrl_vx_u32m1_m
+stencil3_energy_base7b.c:87:12: error: implicit declaration of function ‘__riscv_vfmul_vf_f32m128’; did you mean ‘__riscv_vfmul_vf_f32m1_m’? [-Wimplicit-function-declaration]
+   87 |     vout = __riscv_vfmul_vf_f32m128(vout, 0.25f, vlmax);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~~
+      |            __riscv_vfmul_vf_f32m1_m
+stencil3_energy_base7b.c:88:12: error: implicit declaration of function ‘__riscv_vadd_vv_f32m128’; did you mean ‘__riscv_vfadd_vv_f32m1_m’? [-Wimplicit-function-declaration]
+   88 |     vout = __riscv_vadd_vv_f32m128(vout, __riscv_vsll_vx_f32m128(vin0, 1), vlmax);
+      |            ^~~~~~~~~~~~~~~~~~~~~~~
+      |            __riscv_vfadd_vv_f32m1_m

@@ -1,0 +1,6 @@
+machine,arch,dataset,index_type,concurrency,run_number,run_type,total_execution_time(s),query_execution_time(s),num_queries,total_queries_executed,avg_time_per_query(ms),throughput(qps),avg_total_cpu,avg_per_core,memory_usage_uss_mb,memory_usage_pss_mb,memory_usage_rss_mb,cpu_global_std,start_time,task-clock,cycles,instructions,cache-misses,cache-references,L1-dcache-load-misses,L1-dcache-loads,function_calls,system_calls
+milkv,riscv,sift-128-euclidean,ivfflat,1,1,normal,60.015,59.779,1000,976,61.249,16.263,0,{},0,0,0,0,1778832529.1467822,0,0,0,0,0,0,0,[],[]
+milkv,riscv,sift-128-euclidean,ivfflat,1,2,normal,60.017,59.786,1000,986,60.635,16.429,0,{},0,0,0,0,1778832589.2137666,0,0,0,0,0,0,0,[],[]
+milkv,riscv,sift-128-euclidean,ivfflat,1,3,normal,60.035,59.803,1000,986,60.653,16.424,0,{},0,0,0,0,1778832649.2706952,0,0,0,0,0,0,0,[],[]
+milkv,riscv,sift-128-euclidean,ivfflat,1,4,normal,60.04,59.81,1000,985,60.72,16.406,0,{},0,0,0,0,1778832709.3438923,0,0,0,0,0,0,0,[],[]
+milkv,riscv,sift-128-euclidean,ivfflat,1,5,normal,60.03,59.799,1000,984,60.771,16.392,0,{},0,0,0,0,1778832769.4248521,0,0,0,0,0,0,0,[],[]

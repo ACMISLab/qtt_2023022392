@@ -1,0 +1,6 @@
+- Run CLI help: `python main.py --help`
+- Health check: `python main.py --health-check`
+- Syntax check main entrypoint: `python -m py_compile main.py`
+- Run tests: `python -m pytest -q tests`
+- Fast code/text search on Windows PowerShell: `rg -n "pattern" path`
+- Main entrypoint is `main.py`; optimization/validation flows are routed through it per AGENTS/docs.

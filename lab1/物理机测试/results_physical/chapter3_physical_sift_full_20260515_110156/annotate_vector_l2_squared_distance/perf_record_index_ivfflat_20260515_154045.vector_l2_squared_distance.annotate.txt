@@ -1,0 +1,100 @@
+ Percent |	Source code & Disassembly of vector.so for cpu-clock (154457 samples, percent: local period)
+------------------------------------------------------------------------------------------------------------
+         :
+         : 1     /root/.debug/.build-id/e4/cf6abe347952ef9564f576de10ed20ea68fc04/elf：     文件格式 elf64-littleriscv
+         :
+         :
+         : 4     Disassembly of section .text:
+         :
+         : 6     000000000001c780 <vector_l2_squared_distance>:
+         : 7     vector_l2_squared_distance():
+         : 583   * This saves a sqrt calculation
+         : 584   */
+         : 585   FUNCTION_PREFIX PG_FUNCTION_INFO_V1(vector_l2_squared_distance);
+         : 586   Datum
+         : 587   vector_l2_squared_distance(PG_FUNCTION_ARGS)
+         : 588   {
+    0.55 :   1c780:  addi    sp,sp,-32
+    0.00 :   1c782:  sd      ra,24(sp)
+    3.01 :   1c784:  sd      s0,16(sp)
+    0.41 :   1c786:  sd      s1,8(sp)
+    0.43 :   1c788:  addi    s0,sp,32
+    0.00 :   1c78a:  mv      s1,a0
+         : 584   Vector     *a = PG_GETARG_VECTOR_P(0);
+    0.42 :   1c78c:  ld      a0,32(a0)
+    0.00 :   1c78e:  jal     6890 <pg_detoast_datum@plt>
+    0.40 :   1c792:  mv      a3,a0
+         : 585   Vector     *b = PG_GETARG_VECTOR_P(1);
+    0.01 :   1c794:  ld      a0,48(s1)
+         : 584   Vector     *a = PG_GETARG_VECTOR_P(0);
+    0.42 :   1c796:  mv      s1,a3
+         : 585   Vector     *b = PG_GETARG_VECTOR_P(1);
+    0.01 :   1c798:  jal     6890 <pg_detoast_datum@plt>
+         : 587   CheckDims():
+         : 59    if (a->dim != b->dim)
+    0.43 :   1c79c:  lh      a5,4(s1)
+    0.01 :   1c7a0:  lh      a4,4(a0)
+    0.42 :   1c7a4:  bne     a4,a5,1c80e <vector_l2_squared_distance+0x8e>
+         : 63    vector_l2_squared_distance():
+         :
+         : 590   CheckDims(a, b);
+         :
+         : 592   PG_RETURN_FLOAT8((double) VectorL2SquaredDistance(a->dim, a->x, b->x));
+    1.29 :   1c7a8:  addi    a3,s1,8
+    0.00 :   1c7ac:  addi    a1,a0,8
+         : 595   VectorL2SquaredDistance():
+         : 551   for (int i = 0; i < dim; i++)
+    0.42 :   1c7b0:  blez    a4,1c802 <vector_l2_squared_distance+0x82>
+    0.00 :   1c7b4:  vsetvli a5,zero,e32,m1,ta,ma
+    0.82 :   1c7b8:  vmv.v.i v2,0
+    0.23 :   1c7bc:  vsetvli a5,a4,e32,m1,tu,ma
+         : 553   float           diff = ax[i] - bx[i];
+   13.75 :   1c7c0:  vle32.v v1,(a3)
+   25.23 :   1c7c4:  vle32.v v3,(a1)
+   27.14 :   1c7c8:  slli    a2,a5,0x2
+         : 551   for (int i = 0; i < dim; i++)
+    0.00 :   1c7cc:  sub     a4,a4,a5
+    6.74 :   1c7ce:  add     a3,a3,a2
+    0.00 :   1c7d0:  add     a1,a1,a2
+         : 553   float           diff = ax[i] - bx[i];
+    6.79 :   1c7d2:  vfsub.vv        v1,v1,v3
+         : 555   distance += diff * diff;
+    0.00 :   1c7d6:  vfmacc.vv       v2,v1,v1
+         : 551   for (int i = 0; i < dim; i++)
+    6.72 :   1c7da:  bnez    a4,1c7bc <vector_l2_squared_distance+0x3c>
+    0.00 :   1c7dc:  fmv.w.x fa5,zero
+    0.41 :   1c7e0:  vsetvli a4,zero,e32,m1,ta,ma
+         : 555   vector_l2_squared_distance():
+         : 590   }
+    0.84 :   1c7e4:  ld      ra,24(sp)
+    0.82 :   1c7e6:  vfmv.s.f        v1,fa5
+    0.21 :   1c7ea:  ld      s0,16(sp)
+    0.25 :   1c7ec:  vfredusum.vs    v2,v2,v1
+    0.24 :   1c7f0:  ld      s1,8(sp)
+    0.00 :   1c7f2:  addi    sp,sp,32
+    0.49 :   1c7f4:  vfmv.f.s        fa5,v2
+         : 598   Int64GetDatum():
+         : 405   */
+         : 406   #ifdef USE_FLOAT8_BYVAL
+         : 407   static inline Datum
+         : 408   Int64GetDatum(int64 X)
+         : 409   {
+         : 410   return (Datum) X;
+    0.15 :   1c7f8:  fcvt.d.s        fa5,fa5
+    0.39 :   1c7fc:  fmv.x.d a0,fa5
+         : 413   vector_l2_squared_distance():
+    0.56 :   1c800:  ret
+    0.00 :   1c802:  ld      ra,24(sp)
+    0.00 :   1c804:  ld      s0,16(sp)
+    0.00 :   1c806:  ld      s1,8(sp)
+         : 594   VectorL2SquaredDistance():
+         : 551   for (int i = 0; i < dim; i++)
+    0.00 :   1c808:  li      a0,0
+         : 553   vector_l2_squared_distance():
+         : 590   }
+    0.00 :   1c80a:  addi    sp,sp,32
+    0.00 :   1c80c:  ret
+         : 593   CheckDims():
+    0.00 :   1c80e:  mv      a1,a0
+    0.00 :   1c810:  mv      a0,s1
+    0.00 :   1c812:  jal     71fe <CheckDims.part.0>

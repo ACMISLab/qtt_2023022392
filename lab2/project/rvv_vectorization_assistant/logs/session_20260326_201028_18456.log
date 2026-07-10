@@ -1,0 +1,384 @@
+2026-03-26 20:10:28 [INFO] __main__: session log file: logs\session_20260326_201028_18456.log
+2026-03-26 20:10:28 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\prompts\templates
+2026-03-26 20:10:28 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-03-26 20:10:28 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 6 个模板
+2026-03-26 20:10:28 [INFO] llm.client: LLM提供商初始化成功: rvv_sft_final_mixed_unique_v1_20260319
+2026-03-26 20:10:28 [INFO] shared.directory_manager.llm: LLM目录管理器初始化完成，日志目录: results\llm\data_logs
+2026-03-26 20:10:28 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\prompts\templates
+2026-03-26 20:10:28 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-03-26 20:10:28 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 6 个模板
+2026-03-26 20:10:28 [INFO] knowledge.vec_opt.mapping_engine: 映射规则加载完成: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\knowledge\vec_opt\data\mapping_rules.json (规则数=11)
+2026-03-26 20:10:28 [INFO] remote.ssh_executor: SSH执行器初始化完成，会话ID: 00c25f10
+2026-03-26 20:10:28 [INFO] remote.ssh_executor: 远程服务器: root@172.19.101.29
+2026-03-26 20:10:28 [INFO] remote.ssh_executor: 远程工作目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_00c25f10
+2026-03-26 20:10:28 [INFO] remote.ssh_executor: 测试SSH连接...
+2026-03-26 20:10:29 [INFO] remote.ssh_executor: SSH连接测试成功
+2026-03-26 20:10:29 [INFO] remote.ssh_executor: 设置远程工作环境: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_00c25f10
+2026-03-26 20:10:30 [INFO] remote.ssh_executor: 远程工作环境设置完成
+2026-03-26 20:10:30 [INFO] remote.ssh_executor: 远程执行管理器初始化成功
+2026-03-26 20:10:30 [INFO] info.compiler_manager: [COMPILER_MANAGER] 远程执行模式已启用
+2026-03-26 20:10:30 [INFO] info.compiler_manager: 初始化编译器管理器...
+2026-03-26 20:10:31 [INFO] info.compiler_manager: 发现远程可用编译器: gcc (gcc (Bianbu 14.2.0-4ubuntu2~24.04bb1) 14.2.0)
+2026-03-26 20:10:32 [INFO] info.compiler_manager: 发现远程可用编译器: g++ (g++ (Bianbu 14.2.0-4ubuntu2~24.04bb1) 14.2.0)
+2026-03-26 20:10:34 [INFO] info.compiler_manager: 发现远程可用编译器: clang (Bianbu clang version 18.1.8 (11bb4))
+2026-03-26 20:10:35 [INFO] info.compiler_manager: 发现远程可用编译器: clang++ (Bianbu clang version 18.1.8 (11bb4))
+2026-03-26 20:10:35 [INFO] info.compiler_manager: 发现 4 个可用编译器
+2026-03-26 20:10:35 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 初始化完成
+2026-03-26 20:10:35 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 初始化完成
+2026-03-26 20:10:35 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 开始向量化流程: HalfvecUpdateCenter
+2026-03-26 20:10:35 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 执行 ID: vec_20260326_201035_1696
+2026-03-26 20:10:35 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始分析阶段
+2026-03-26 20:10:35 [INFO] info.compiler_manager: 开始编译文件: C:\Users\30747\AppData\Local\Temp\pgvector_tu_HalfvecUpdateCenter_wh084k27\HalfvecUpdateCenter.c
+2026-03-26 20:10:36 [INFO] remote.ssh_executor: 设置远程工作环境: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_00c25f10
+2026-03-26 20:10:37 [INFO] remote.ssh_executor: 远程工作环境设置完成
+2026-03-26 20:10:42 [INFO] remote.ssh_executor: 成功下载目标文件: HalfvecUpdateCenter_vectorization.s
+2026-03-26 20:10:42 [INFO] info.compiler_manager: 远程编译成功，开始下载汇编文件
+2026-03-26 20:10:43 [INFO] info.compiler_manager: 汇编文件下载成功: C:\Users\30747\AppData\Local\Temp\rvv_ssh_00c25f10_sy9s6re0\HalfvecUpdateCenter_vectorization.s
+2026-03-26 20:10:43 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 分析完成: 向量化=True, 向量指令数=4
+2026-03-26 20:10:43 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: analysis → optimization
+2026-03-26 20:10:43 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-03-26 20:10:46 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-03-26 20:10:46 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:10:46 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:10:48 [INFO] llm: LLM调用成功，耗时: 1.96秒
+2026-03-26 20:10:48 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 521
+2026-03-26 20:10:48 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-03-26 20:10:48 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-03-26 20:10:48 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-03-26 20:10:48 [INFO] validation.test_generator: 生成简单测试程序: HalfvecUpdateCenter
+2026-03-26 20:10:48 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:10:59 [INFO] remote.ssh_executor: 执行远程二进制: tmp863vsg1v
+2026-03-26 20:11:02 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:11:09 [INFO] remote.ssh_executor: 执行远程二进制: tmp863vsg1v
+2026-03-26 20:11:11 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=True, checksum 匹配=True
+2026-03-26 20:11:12 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 性能不达标 (0.18x < 1.2x)，进入性能分析阶段
+2026-03-26 20:11:12 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → performance_analysis
+2026-03-26 20:11:12 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始性能分析阶段
+2026-03-26 20:11:12 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 进行性能分析
+2026-03-26 20:11:12 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:11:12 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:11:14 [INFO] llm: LLM调用成功，耗时: 2.02秒
+2026-03-26 20:11:14 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 性能分析完成
+2026-03-26 20:11:14 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: performance_analysis → lesson_extraction
+2026-03-26 20:11:14 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-03-26 20:11:14 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-03-26 20:11:14 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:11:14 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:11:16 [INFO] llm: LLM调用成功，耗时: 1.46秒
+2026-03-26 20:11:16 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 1
+2026-03-26 20:11:16 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 1 次迭代
+2026-03-26 20:11:16 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-03-26 20:11:16 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-03-26 20:11:16 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-03-26 20:11:16 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:11:16 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:11:18 [INFO] llm: LLM调用成功，耗时: 2.09秒
+2026-03-26 20:11:18 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 521
+2026-03-26 20:11:18 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-03-26 20:11:18 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-03-26 20:11:18 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-03-26 20:11:18 [INFO] validation.test_generator: 生成简单测试程序: HalfvecUpdateCenter
+2026-03-26 20:11:18 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:11:28 [INFO] remote.ssh_executor: 执行远程二进制: tmpwzqmi9ea
+2026-03-26 20:11:30 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:11:37 [INFO] remote.ssh_executor: 执行远程二进制: tmpwzqmi9ea
+2026-03-26 20:11:39 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=True, checksum 匹配=True
+2026-03-26 20:11:41 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 性能不达标 (0.11x < 1.2x)，进入性能分析阶段
+2026-03-26 20:11:41 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → performance_analysis
+2026-03-26 20:11:41 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始性能分析阶段
+2026-03-26 20:11:41 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 进行性能分析
+2026-03-26 20:11:41 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:11:41 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:11:43 [INFO] llm: LLM调用成功，耗时: 2.42秒
+2026-03-26 20:11:43 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 性能分析完成
+2026-03-26 20:11:43 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: performance_analysis → lesson_extraction
+2026-03-26 20:11:43 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-03-26 20:11:43 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-03-26 20:11:43 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:11:43 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:11:44 [INFO] llm: LLM调用成功，耗时: 0.98秒
+2026-03-26 20:11:44 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 2
+2026-03-26 20:11:44 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 2 次迭代
+2026-03-26 20:11:44 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-03-26 20:11:44 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-03-26 20:11:44 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-03-26 20:11:44 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:11:44 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:11:46 [INFO] llm: LLM调用成功，耗时: 2.28秒
+2026-03-26 20:11:46 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 521
+2026-03-26 20:11:46 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-03-26 20:11:46 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-03-26 20:11:46 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-03-26 20:11:46 [INFO] validation.test_generator: 生成简单测试程序: HalfvecUpdateCenter
+2026-03-26 20:11:46 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:11:55 [INFO] remote.ssh_executor: 执行远程二进制: tmpbk9y52t7
+2026-03-26 20:11:57 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:12:05 [INFO] remote.ssh_executor: 执行远程二进制: tmpbk9y52t7
+2026-03-26 20:12:07 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=True, checksum 匹配=True
+2026-03-26 20:12:08 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 性能不达标 (0.25x < 1.2x)，进入性能分析阶段
+2026-03-26 20:12:08 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → performance_analysis
+2026-03-26 20:12:08 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始性能分析阶段
+2026-03-26 20:12:08 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 进行性能分析
+2026-03-26 20:12:08 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:12:08 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:12:10 [INFO] llm: LLM调用成功，耗时: 1.52秒
+2026-03-26 20:12:10 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 性能分析完成
+2026-03-26 20:12:10 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: performance_analysis → lesson_extraction
+2026-03-26 20:12:10 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-03-26 20:12:10 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-03-26 20:12:10 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:12:10 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:12:11 [INFO] llm: LLM调用成功，耗时: 1.03秒
+2026-03-26 20:12:11 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 3
+2026-03-26 20:12:11 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 3 次迭代
+2026-03-26 20:12:11 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-03-26 20:12:11 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-03-26 20:12:11 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-03-26 20:12:11 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:12:11 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:12:13 [INFO] llm: LLM调用成功，耗时: 1.75秒
+2026-03-26 20:12:13 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 521
+2026-03-26 20:12:13 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-03-26 20:12:13 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-03-26 20:12:13 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-03-26 20:12:13 [INFO] validation.test_generator: 生成简单测试程序: HalfvecUpdateCenter
+2026-03-26 20:12:13 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:12:25 [INFO] remote.ssh_executor: 执行远程二进制: tmpfrrrhd8d
+2026-03-26 20:12:27 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:12:33 [INFO] remote.ssh_executor: 执行远程二进制: tmpfrrrhd8d
+2026-03-26 20:12:35 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=True, checksum 匹配=True
+2026-03-26 20:12:36 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 性能不达标 (0.30x < 1.2x)，进入性能分析阶段
+2026-03-26 20:12:36 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → performance_analysis
+2026-03-26 20:12:36 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始性能分析阶段
+2026-03-26 20:12:36 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 进行性能分析
+2026-03-26 20:12:36 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:12:36 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:12:38 [INFO] llm: LLM调用成功，耗时: 2.04秒
+2026-03-26 20:12:38 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 性能分析完成
+2026-03-26 20:12:38 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: performance_analysis → lesson_extraction
+2026-03-26 20:12:38 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-03-26 20:12:38 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-03-26 20:12:38 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:12:38 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:12:39 [INFO] llm: LLM调用成功，耗时: 1.09秒
+2026-03-26 20:12:39 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 4
+2026-03-26 20:12:39 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 4 次迭代
+2026-03-26 20:12:39 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-03-26 20:12:39 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-03-26 20:12:39 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-03-26 20:12:39 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:12:39 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:12:41 [INFO] llm: LLM调用成功，耗时: 1.81秒
+2026-03-26 20:12:41 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 521
+2026-03-26 20:12:41 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-03-26 20:12:41 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-03-26 20:12:41 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-03-26 20:12:41 [INFO] validation.test_generator: 生成简单测试程序: HalfvecUpdateCenter
+2026-03-26 20:12:41 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:12:54 [INFO] remote.ssh_executor: 执行远程二进制: tmpygh9pcxy
+2026-03-26 20:12:56 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:13:02 [INFO] remote.ssh_executor: 执行远程二进制: tmpygh9pcxy
+2026-03-26 20:13:03 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=True, checksum 匹配=True
+2026-03-26 20:13:04 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 性能不达标 (0.19x < 1.2x)，进入性能分析阶段
+2026-03-26 20:13:04 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → performance_analysis
+2026-03-26 20:13:04 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始性能分析阶段
+2026-03-26 20:13:04 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 进行性能分析
+2026-03-26 20:13:04 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:13:04 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:13:06 [INFO] llm: LLM调用成功，耗时: 2.18秒
+2026-03-26 20:13:07 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 性能分析完成
+2026-03-26 20:13:07 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: performance_analysis → lesson_extraction
+2026-03-26 20:13:07 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-03-26 20:13:07 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-03-26 20:13:07 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:13:07 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:13:08 [INFO] llm: LLM调用成功，耗时: 1.56秒
+2026-03-26 20:13:08 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 5
+2026-03-26 20:13:08 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 5 次迭代
+2026-03-26 20:13:08 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-03-26 20:13:08 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-03-26 20:13:08 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-03-26 20:13:08 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:13:08 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:13:10 [INFO] llm: LLM调用成功，耗时: 2.31秒
+2026-03-26 20:13:10 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 521
+2026-03-26 20:13:10 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-03-26 20:13:10 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-03-26 20:13:10 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-03-26 20:13:10 [INFO] validation.test_generator: 生成简单测试程序: HalfvecUpdateCenter
+2026-03-26 20:13:10 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:13:22 [INFO] remote.ssh_executor: 执行远程二进制: tmpkyvmymsf
+2026-03-26 20:13:24 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:13:30 [INFO] remote.ssh_executor: 执行远程二进制: tmpkyvmymsf
+2026-03-26 20:13:31 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=True, checksum 匹配=True
+2026-03-26 20:13:32 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 性能不达标 (0.14x < 1.2x)，进入性能分析阶段
+2026-03-26 20:13:32 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → performance_analysis
+2026-03-26 20:13:32 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始性能分析阶段
+2026-03-26 20:13:32 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 进行性能分析
+2026-03-26 20:13:32 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:13:32 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:13:34 [INFO] llm: LLM调用成功，耗时: 2.12秒
+2026-03-26 20:13:34 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 性能分析完成
+2026-03-26 20:13:34 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: performance_analysis → lesson_extraction
+2026-03-26 20:13:34 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-03-26 20:13:34 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-03-26 20:13:34 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:13:34 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:13:36 [INFO] llm: LLM调用成功，耗时: 1.26秒
+2026-03-26 20:13:36 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 6
+2026-03-26 20:13:36 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 6 次迭代
+2026-03-26 20:13:36 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-03-26 20:13:36 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-03-26 20:13:36 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-03-26 20:13:36 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:13:36 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:13:38 [INFO] llm: LLM调用成功，耗时: 2.11秒
+2026-03-26 20:13:38 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 521
+2026-03-26 20:13:38 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-03-26 20:13:38 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-03-26 20:13:38 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-03-26 20:13:38 [INFO] validation.test_generator: 生成简单测试程序: HalfvecUpdateCenter
+2026-03-26 20:13:38 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:13:47 [INFO] remote.ssh_executor: 执行远程二进制: tmpid9bgqfc
+2026-03-26 20:13:49 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:13:55 [INFO] remote.ssh_executor: 执行远程二进制: tmpid9bgqfc
+2026-03-26 20:13:57 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=True, checksum 匹配=True
+2026-03-26 20:13:58 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 性能不达标 (0.15x < 1.2x)，进入性能分析阶段
+2026-03-26 20:13:58 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → performance_analysis
+2026-03-26 20:13:58 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始性能分析阶段
+2026-03-26 20:13:58 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 进行性能分析
+2026-03-26 20:13:58 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:13:58 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:14:01 [INFO] llm: LLM调用成功，耗时: 2.79秒
+2026-03-26 20:14:01 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 性能分析完成
+2026-03-26 20:14:01 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: performance_analysis → lesson_extraction
+2026-03-26 20:14:01 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-03-26 20:14:01 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-03-26 20:14:01 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:14:01 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:14:02 [INFO] llm: LLM调用成功，耗时: 1.27秒
+2026-03-26 20:14:02 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 7
+2026-03-26 20:14:02 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 7 次迭代
+2026-03-26 20:14:02 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-03-26 20:14:02 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-03-26 20:14:02 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-03-26 20:14:02 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:14:02 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:14:04 [INFO] llm: LLM调用成功，耗时: 2.34秒
+2026-03-26 20:14:04 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 521
+2026-03-26 20:14:04 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-03-26 20:14:04 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-03-26 20:14:04 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-03-26 20:14:04 [INFO] validation.test_generator: 生成简单测试程序: HalfvecUpdateCenter
+2026-03-26 20:14:04 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:14:17 [INFO] remote.ssh_executor: 执行远程二进制: tmp7qribkcc
+2026-03-26 20:14:19 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:14:25 [INFO] remote.ssh_executor: 执行远程二进制: tmp7qribkcc
+2026-03-26 20:14:27 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=True, checksum 匹配=True
+2026-03-26 20:14:28 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 性能不达标 (0.15x < 1.2x)，进入性能分析阶段
+2026-03-26 20:14:28 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → performance_analysis
+2026-03-26 20:14:28 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始性能分析阶段
+2026-03-26 20:14:28 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 进行性能分析
+2026-03-26 20:14:28 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:14:28 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:14:30 [INFO] llm: LLM调用成功，耗时: 2.02秒
+2026-03-26 20:14:30 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 性能分析完成
+2026-03-26 20:14:30 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: performance_analysis → lesson_extraction
+2026-03-26 20:14:30 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-03-26 20:14:30 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-03-26 20:14:30 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:14:30 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:14:31 [INFO] llm: LLM调用成功，耗时: 1.17秒
+2026-03-26 20:14:31 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 8
+2026-03-26 20:14:31 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 8 次迭代
+2026-03-26 20:14:31 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-03-26 20:14:31 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-03-26 20:14:31 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-03-26 20:14:31 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:14:31 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:14:33 [INFO] llm: LLM调用成功，耗时: 2.11秒
+2026-03-26 20:14:33 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 521
+2026-03-26 20:14:33 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-03-26 20:14:33 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-03-26 20:14:33 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-03-26 20:14:33 [INFO] validation.test_generator: 生成简单测试程序: HalfvecUpdateCenter
+2026-03-26 20:14:33 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:14:44 [INFO] remote.ssh_executor: 执行远程二进制: tmpeibm8hhb
+2026-03-26 20:14:46 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:14:52 [INFO] remote.ssh_executor: 执行远程二进制: tmpeibm8hhb
+2026-03-26 20:14:54 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=True, checksum 匹配=True
+2026-03-26 20:14:55 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 性能不达标 (0.32x < 1.2x)，进入性能分析阶段
+2026-03-26 20:14:55 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → performance_analysis
+2026-03-26 20:14:55 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始性能分析阶段
+2026-03-26 20:14:55 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 进行性能分析
+2026-03-26 20:14:55 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:14:55 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:14:57 [INFO] llm: LLM调用成功，耗时: 2.25秒
+2026-03-26 20:14:57 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 性能分析完成
+2026-03-26 20:14:57 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: performance_analysis → lesson_extraction
+2026-03-26 20:14:57 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-03-26 20:14:57 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-03-26 20:14:57 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:14:57 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:14:59 [INFO] llm: LLM调用成功，耗时: 1.42秒
+2026-03-26 20:14:59 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 9
+2026-03-26 20:14:59 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 9 次迭代
+2026-03-26 20:14:59 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-03-26 20:14:59 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-03-26 20:14:59 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-03-26 20:14:59 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:14:59 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:15:00 [INFO] llm: LLM调用成功，耗时: 1.67秒
+2026-03-26 20:15:00 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 459
+2026-03-26 20:15:00 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-03-26 20:15:00 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-03-26 20:15:00 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-03-26 20:15:00 [INFO] validation.test_generator: 生成简单测试程序: HalfvecUpdateCenter
+2026-03-26 20:15:00 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:15:09 [INFO] remote.ssh_executor: 执行远程二进制: tmpx3a6g641
+2026-03-26 20:15:11 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:15:18 [INFO] remote.ssh_executor: 执行远程二进制: tmpx3a6g641
+2026-03-26 20:15:20 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=True, checksum 匹配=True
+2026-03-26 20:15:21 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 性能不达标 (0.31x < 1.2x)，进入性能分析阶段
+2026-03-26 20:15:21 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → performance_analysis
+2026-03-26 20:15:21 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始性能分析阶段
+2026-03-26 20:15:21 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 进行性能分析
+2026-03-26 20:15:21 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:15:21 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:15:23 [INFO] llm: LLM调用成功，耗时: 2.15秒
+2026-03-26 20:15:23 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 性能分析完成
+2026-03-26 20:15:23 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: performance_analysis → lesson_extraction
+2026-03-26 20:15:23 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始教训提取阶段
+2026-03-26 20:15:23 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 提取教训
+2026-03-26 20:15:23 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:15:23 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:15:25 [INFO] llm: LLM调用成功，耗时: 1.34秒
+2026-03-26 20:15:25 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 教训提取完成，累计教训数: 10
+2026-03-26 20:15:25 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 教训提取完成，开始第 10 次迭代
+2026-03-26 20:15:25 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: lesson_extraction → optimization
+2026-03-26 20:15:25 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始优化阶段
+2026-03-26 20:15:25 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 调用 LLM 生成优化代码
+2026-03-26 20:15:25 [INFO] llm: LLM调用配置 - 超时: 300秒, 最大重试: 5次
+2026-03-26 20:15:25 [INFO] llm: LLM调用开始 (尝试 1/6)，超时设置: 300秒
+2026-03-26 20:15:27 [INFO] llm: LLM调用成功，耗时: 2.10秒
+2026-03-26 20:15:27 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 优化完成，代码长度: 527
+2026-03-26 20:15:27 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: optimization → validation
+2026-03-26 20:15:27 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始验证阶段
+2026-03-26 20:15:27 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证阶段使用远程执行模式
+2026-03-26 20:15:27 [INFO] validation.test_generator: 生成简单测试程序: HalfvecUpdateCenter
+2026-03-26 20:15:27 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:15:38 [INFO] remote.ssh_executor: 执行远程二进制: tmprv0xsknx
+2026-03-26 20:15:40 [INFO] validation.execution_engine: 开始执行测试: HalfvecUpdateCenter
+2026-03-26 20:15:49 [INFO] remote.ssh_executor: 执行远程二进制: tmprv0xsknx
+2026-03-26 20:15:50 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 验证完成: 成功=True, checksum 匹配=True
+2026-03-26 20:15:52 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] hard gate: 性能最终不达标 (0.15x < 1.2x)，结束为 ERROR
+2026-03-26 20:15:52 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: validation → error
+2026-03-26 20:15:52 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 结果已保存: vectorization_results\vec_20260326_201035_1696_result.json
+2026-03-26 20:15:52 [ERROR] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] vectorization failed: 性能不达标（hard gate）: speedup 0.1507 < target 1.2000
+2026-03-26 20:15:52 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_00c25f10
+2026-03-26 20:15:52 [INFO] remote.ssh_executor: 清理本地临时目录: C:\Users\30747\AppData\Local\Temp\rvv_ssh_00c25f10_sy9s6re0
+2026-03-26 20:15:52 [INFO] llm: 正在清理LLMManager资源...
+2026-03-26 20:15:52 [INFO] llm.performance_monitor: 性能监控器定时报告已关闭。
+2026-03-26 20:15:52 [INFO] llm: LLMManager资源清理完成。
+2026-03-26 20:15:52 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_00c25f10
+2026-03-26 20:15:53 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_00c25f10

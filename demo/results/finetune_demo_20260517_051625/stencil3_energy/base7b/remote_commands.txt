@@ -1,0 +1,4 @@
+mkdir: ssh -o StrictHostKeyChecking=accept-new -i C:/Users/30747/.ssh/id_rsa_milkv root@172.19.101.29 "mkdir -p /home/qtt/worksapces/lab2/demo_runs/finetune_demo_20260517_051625_stencil3_energy_base7b"
+scp: scp -o StrictHostKeyChecking=accept-new -i C:/Users/30747/.ssh/id_rsa_milkv stencil3_energy_base7b.c root@172.19.101.29:/home/qtt/worksapces/lab2/demo_runs/finetune_demo_20260517_051625_stencil3_energy_base7b/stencil3_energy_base7b.c
+compile: ssh -o StrictHostKeyChecking=accept-new -i C:/Users/30747/.ssh/id_rsa_milkv root@172.19.101.29 "cd /home/qtt/worksapces/lab2/demo_runs/finetune_demo_20260517_051625_stencil3_energy_base7b && gcc -O3 -march=rv64gcv_zvfh -mabi=lp64d -std=c11 stencil3_energy_base7b.c -lm -o demo.out"
+run: ssh -o StrictHostKeyChecking=accept-new -i C:/Users/30747/.ssh/id_rsa_milkv root@172.19.101.29 "cd /home/qtt/worksapces/lab2/demo_runs/finetune_demo_20260517_051625_stencil3_energy_base7b && ./demo.out"

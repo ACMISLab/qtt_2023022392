@@ -1,0 +1,45 @@
+weighted_l2_clip_base7b.c: In function ‘target_weighted_l2_clip’:
+weighted_l2_clip_base7b.c:65:20: error: implicit declaration of function ‘__riscv_vsetvl_e32m128’; did you mean ‘__riscv_vsetvl_e32m8’? [-Wimplicit-function-declaration]
+   65 |     size_t vlmax = __riscv_vsetvl_e32m128(n);
+      |                    ^~~~~~~~~~~~~~~~~~~~~~
+      |                    __riscv_vsetvl_e32m8
+weighted_l2_clip_base7b.c:67:9: error: unknown type name ‘vfloat32m128’; did you mean ‘vfloat32m1_t’?
+   67 |         vfloat32m128 va = __riscv_vle32_v_f32m128(a + i, vlmax);
+      |         ^~~~~~~~~~~~
+      |         vfloat32m1_t
+weighted_l2_clip_base7b.c:67:27: error: implicit declaration of function ‘__riscv_vle32_v_f32m128’; did you mean ‘__riscv_vle32_v_f32m1_m’? [-Wimplicit-function-declaration]
+   67 |         vfloat32m128 va = __riscv_vle32_v_f32m128(a + i, vlmax);
+      |                           ^~~~~~~~~~~~~~~~~~~~~~~
+      |                           __riscv_vle32_v_f32m1_m
+weighted_l2_clip_base7b.c:68:9: error: unknown type name ‘vfloat32m128’; did you mean ‘vfloat32m1_t’?
+   68 |         vfloat32m128 vb = __riscv_vle32_v_f32m128(b + i, vlmax);
+      |         ^~~~~~~~~~~~
+      |         vfloat32m1_t
+weighted_l2_clip_base7b.c:69:9: error: unknown type name ‘vfloat32m128’; did you mean ‘vfloat32m1_t’?
+   69 |         vfloat32m128 vw = __riscv_vle32_v_f32m128(w + i, vlmax);
+      |         ^~~~~~~~~~~~
+      |         vfloat32m1_t
+weighted_l2_clip_base7b.c:70:9: error: unknown type name ‘vfloat32m128’; did you mean ‘vfloat32m1_t’?
+   70 |         vfloat32m128 vdiff = __riscv_vsub_vv_f32m128(va, vb, vlmax);
+      |         ^~~~~~~~~~~~
+      |         vfloat32m1_t
+weighted_l2_clip_base7b.c:70:30: error: implicit declaration of function ‘__riscv_vsub_vv_f32m128’; did you mean ‘__riscv_vfsub_vv_f32m1_m’? [-Wimplicit-function-declaration]
+   70 |         vfloat32m128 vdiff = __riscv_vsub_vv_f32m128(va, vb, vlmax);
+      |                              ^~~~~~~~~~~~~~~~~~~~~~~
+      |                              __riscv_vfsub_vv_f32m1_m
+weighted_l2_clip_base7b.c:71:9: error: unknown type name ‘vfloat32m128’; did you mean ‘vfloat32m1_t’?
+   71 |         vfloat32m128 vterm = __riscv_vmul_vv_f32m128(vdiff, vdiff, vlmax);
+      |         ^~~~~~~~~~~~
+      |         vfloat32m1_t
+weighted_l2_clip_base7b.c:71:30: error: implicit declaration of function ‘__riscv_vmul_vv_f32m128’; did you mean ‘__riscv_vfmul_vv_f32m1_m’? [-Wimplicit-function-declaration]
+   71 |         vfloat32m128 vterm = __riscv_vmul_vv_f32m128(vdiff, vdiff, vlmax);
+      |                              ^~~~~~~~~~~~~~~~~~~~~~~
+      |                              __riscv_vfmul_vv_f32m1_m
+weighted_l2_clip_base7b.c:73:17: error: implicit declaration of function ‘__riscv_vclip2_vf_f32m128’; did you mean ‘__riscv_vfmin_vf_f32m1_m’? [-Wimplicit-function-declaration]
+   73 |         vterm = __riscv_vclip2_vf_f32m128(vterm, lower, upper, vlmax);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~
+      |                 __riscv_vfmin_vf_f32m1_m
+weighted_l2_clip_base7b.c:74:16: error: implicit declaration of function ‘__riscv_vsredsum_vs_f32m128_f32m128’; did you mean ‘__riscv_vfredosum_vs_f32m8_f32m1_m’? [-Wimplicit-function-declaration]
+   74 |         acc += __riscv_vsredsum_vs_f32m128_f32m128(acc, vterm, vlmax);
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+      |                __riscv_vfredosum_vs_f32m8_f32m1_m

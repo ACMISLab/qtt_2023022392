@@ -1,0 +1,197 @@
+2026-05-15 16:13:52 - INFO - Logging setup complete.
+2026-05-15 16:13:52 - INFO - 性能监控配置：enable_mpstat=False, enable_smem=False
+2026-05-15 16:13:52 - INFO - 从/sys/fs/cgroup/pg_limits/cpuset.cpus读取到cpuset.cpus值: 0-7
+2026-05-15 16:13:52 - INFO - 将监控以下CPU核心: ['0', '1', '2', '3', '4', '5', '6', '7']
+2026-05-15 16:13:52 - INFO - Starting search application...
+2026-05-15 16:13:52 - INFO - 启动性能监控...
+2026-05-15 16:13:52 - INFO - mpstat监控已禁用
+2026-05-15 16:13:52 - INFO - smem监控已禁用
+2026-05-15 16:13:52 - INFO - 性能监控配置完成
+2026-05-15 16:13:52 - INFO - Testing ivfflat index...
+2026-05-15 16:13:52 - INFO - 根据数据集 'SIFT' 选择数据库表: 'sift_128_euclidean_vec'
+2026-05-15 16:13:53 - INFO - Dropped index: sift_128_euclidean_vec_feature_hnsw_idx
+2026-05-15 16:13:53 - INFO - Index already exists: sift_128_euclidean_vec_feature_ivfflat_idx on table sift_128_euclidean_vec
+2026-05-15 16:13:53 - INFO - 使用模式 'sift-*.csv' 找到与数据集 'SIFT' 匹配的文件: ['sift-128-euclidean.csv']
+2026-05-15 16:13:53 - INFO - 为数据集 'SIFT' (表 'sift_128_euclidean_vec') 从文件 /home/qtt/worksapces/lab1/sql/sift-128-euclidean.csv 加载了 1000 个查询
+2026-05-15 16:13:53 - INFO - Total loaded queries: 1000
+2026-05-15 16:13:53 - INFO - Processing dataset sift-128-euclidean.csv with 1000 queries
+2026-05-15 16:13:53 - INFO - Running with concurrency level: 1
+2026-05-15 16:13:53 - INFO - Run 1/5 for ivfflat index, sift-128-euclidean.csv dataset, concurrency 1
+2026-05-15 16:13:53 - INFO - Run 1/5: 准备性能监控文件，文件 sift-128-euclidean.csv
+2026-05-15 16:13:53 - INFO - 将执行查询循环，固定执行时间为 60 秒
+2026-05-15 16:13:53 - INFO - 使用用户 'qtt' 启动perf record
+2026-05-15 16:13:53 - INFO - Started perf record recording to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/perf_record_ivfflat_1_sift-128-euclidean.csv_20260515_161353.data
+2026-05-15 16:13:53 - INFO - Run 1/5: 在查询开始前启动perf record监控
+2026-05-15 16:13:53 - INFO - 查询线程已启动，等待2秒让查询稳定运行...
+2026-05-15 16:13:53 - INFO - Session parameter set for ivfflat: ivfflat.probes=20
+2026-05-15 16:13:53 - INFO - Prepared query lab2_ann_query_3472815_273259319680_227e77201d794fe7afcdac115786d9e3: SELECT id FROM sift_128_euclidean_vec ORDER BY value <-> $1 LIMIT 100
+2026-05-15 16:13:55 - INFO - [2026-05-15 16:13:55] 从/sys/fs/cgroup/pg_limits/cgroup.procs读取到7个进程PID
+2026-05-15 16:13:55 - INFO - [2026-05-15 16:13:55] PID详细列表: ['3463537', '3463538', '3463539', '3463541', '3463542', '3463543', '3472825']
+2026-05-15 16:13:55 - INFO - [2026-05-15 16:13:55] PostgreSQL相关进程 (7个): ['3463537', '3463538', '3463539', '3463541', '3463542', '3463543', '3472825']
+2026-05-15 16:13:55 - INFO - 查询稳定运行2秒后检测到7个进程
+2026-05-15 16:14:53 - INFO - 工作线程执行了 960 个查询
+2026-05-15 16:14:53 - INFO - Max thread time: 59.81s, Total thread time: 59.81s
+2026-05-15 16:14:53 - INFO - Total execution time for file sift-128-euclidean.csv: 60.04 seconds
+2026-05-15 16:14:53 - INFO - Total queries executed: 960
+2026-05-15 16:14:53 - INFO - 正在终止perf record进程 (PID: 3472826)...
+2026-05-15 16:14:53 - INFO - 发送SIGINT信号到PID: 3472826
+2026-05-15 16:14:54 - INFO - 等待perf进程 3472826 终止... (0秒)
+2026-05-15 16:14:58 - WARNING - perf进程 3472826 未响应SIGINT，尝试使用SIGTERM...
+2026-05-15 16:15:03 - WARNING - perf进程 3472826 仍未终止，使用SIGKILL强制终止...
+2026-05-15 16:15:06 - ERROR - 无法终止perf进程 3472826，可能需要手动清理
+2026-05-15 16:15:06 - INFO - perf record记录已停止
+2026-05-15 16:15:09 - INFO - Successfully parsed 200 function calls
+2026-05-15 16:15:09 - INFO - Run 1/5: 解析了perf record数据
+2026-05-15 16:15:09 - INFO - 分析性能数据：时间窗口 1778832833.076566 到 1778832893.1185641
+2026-05-15 16:15:09 - INFO - mpstat监控已禁用，使用默认CPU数据
+2026-05-15 16:15:09 - INFO - smem监控已禁用，使用默认内存数据
+2026-05-15 16:15:09 - INFO - Performance analysis: avg_total_cpu=0.00%, monitored_cores=0, global_std=0.00%, avg_mem_uss=0.00MB, avg_mem_pss=0.00MB, avg_mem_rss=0.00MB
+2026-05-15 16:15:09 - INFO - 性能数据分析完成：CPU: 0.00%, 内存USS: 0.00MB
+2026-05-15 16:15:09 - INFO - Results saved to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/search_results_20260515_1613.csv
+2026-05-15 16:15:09 - INFO - Readable results saved to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/search_results_20260515_1613_readable.csv
+2026-05-15 16:15:09 - INFO - Result appended to aggregate CSV: /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/aggregate_results.csv
+2026-05-15 16:15:09 - INFO - Result appended and all results saved to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/search_results_20260515_1613.csv
+2026-05-15 16:15:09 - INFO - Run 2/5 for ivfflat index, sift-128-euclidean.csv dataset, concurrency 1
+2026-05-15 16:15:09 - INFO - Run 2/5: 准备性能监控文件，文件 sift-128-euclidean.csv
+2026-05-15 16:15:09 - INFO - 将执行查询循环，固定执行时间为 60 秒
+2026-05-15 16:15:09 - INFO - 使用用户 'qtt' 启动perf record
+2026-05-15 16:15:09 - INFO - Started perf record recording to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/perf_record_ivfflat_1_sift-128-euclidean.csv_20260515_161509.data
+2026-05-15 16:15:09 - INFO - Run 2/5: 在查询开始前启动perf record监控
+2026-05-15 16:15:09 - INFO - 查询线程已启动，等待2秒让查询稳定运行...
+2026-05-15 16:15:09 - INFO - Session parameter set for ivfflat: ivfflat.probes=20
+2026-05-15 16:15:09 - INFO - Prepared query lab2_ann_query_3472815_273259319680_3328048e547646ba85c78a1bc46a55da: SELECT id FROM sift_128_euclidean_vec ORDER BY value <-> $1 LIMIT 100
+2026-05-15 16:15:11 - INFO - [2026-05-15 16:15:11] 从/sys/fs/cgroup/pg_limits/cgroup.procs读取到7个进程PID
+2026-05-15 16:15:11 - INFO - [2026-05-15 16:15:11] PID详细列表: ['3463537', '3463538', '3463539', '3463541', '3463542', '3463543', '3472825']
+2026-05-15 16:15:11 - INFO - [2026-05-15 16:15:11] PostgreSQL相关进程 (7个): ['3463537', '3463538', '3463539', '3463541', '3463542', '3463543', '3472825']
+2026-05-15 16:15:11 - INFO - 查询稳定运行2秒后检测到7个进程
+2026-05-15 16:16:09 - INFO - 工作线程执行了 971 个查询
+2026-05-15 16:16:09 - INFO - Max thread time: 59.81s, Total thread time: 59.81s
+2026-05-15 16:16:09 - INFO - Total execution time for file sift-128-euclidean.csv: 60.04 seconds
+2026-05-15 16:16:09 - INFO - Total queries executed: 971
+2026-05-15 16:16:09 - INFO - 正在终止perf record进程 (PID: 3472937)...
+2026-05-15 16:16:09 - INFO - 发送SIGINT信号到PID: 3472937
+2026-05-15 16:16:10 - INFO - 等待perf进程 3472937 终止... (0秒)
+2026-05-15 16:16:15 - WARNING - perf进程 3472937 未响应SIGINT，尝试使用SIGTERM...
+2026-05-15 16:16:20 - WARNING - perf进程 3472937 仍未终止，使用SIGKILL强制终止...
+2026-05-15 16:16:22 - ERROR - 无法终止perf进程 3472937，可能需要手动清理
+2026-05-15 16:16:22 - INFO - perf record记录已停止
+2026-05-15 16:16:26 - INFO - Successfully parsed 200 function calls
+2026-05-15 16:16:26 - INFO - Run 2/5: 解析了perf record数据
+2026-05-15 16:16:26 - INFO - 分析性能数据：时间窗口 1778832909.6862366 到 1778832969.7242625
+2026-05-15 16:16:26 - INFO - mpstat监控已禁用，使用默认CPU数据
+2026-05-15 16:16:26 - INFO - smem监控已禁用，使用默认内存数据
+2026-05-15 16:16:26 - INFO - Performance analysis: avg_total_cpu=0.00%, monitored_cores=0, global_std=0.00%, avg_mem_uss=0.00MB, avg_mem_pss=0.00MB, avg_mem_rss=0.00MB
+2026-05-15 16:16:26 - INFO - 性能数据分析完成：CPU: 0.00%, 内存USS: 0.00MB
+2026-05-15 16:16:26 - INFO - Results saved to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/search_results_20260515_1613.csv
+2026-05-15 16:16:26 - INFO - Readable results saved to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/search_results_20260515_1613_readable.csv
+2026-05-15 16:16:26 - INFO - Result appended to aggregate CSV: /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/aggregate_results.csv
+2026-05-15 16:16:26 - INFO - Result appended and all results saved to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/search_results_20260515_1613.csv
+2026-05-15 16:16:26 - INFO - Run 3/5 for ivfflat index, sift-128-euclidean.csv dataset, concurrency 1
+2026-05-15 16:16:26 - INFO - Run 3/5: 准备性能监控文件，文件 sift-128-euclidean.csv
+2026-05-15 16:16:26 - INFO - 将执行查询循环，固定执行时间为 60 秒
+2026-05-15 16:16:26 - INFO - 使用用户 'qtt' 启动perf record
+2026-05-15 16:16:26 - INFO - Started perf record recording to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/perf_record_ivfflat_1_sift-128-euclidean.csv_20260515_161626.data
+2026-05-15 16:16:26 - INFO - Run 3/5: 在查询开始前启动perf record监控
+2026-05-15 16:16:26 - INFO - 查询线程已启动，等待2秒让查询稳定运行...
+2026-05-15 16:16:26 - INFO - Session parameter set for ivfflat: ivfflat.probes=20
+2026-05-15 16:16:26 - INFO - Prepared query lab2_ann_query_3472815_273259319680_d5e9e873388d416589f8dae615918090: SELECT id FROM sift_128_euclidean_vec ORDER BY value <-> $1 LIMIT 100
+2026-05-15 16:16:28 - INFO - [2026-05-15 16:16:28] 从/sys/fs/cgroup/pg_limits/cgroup.procs读取到7个进程PID
+2026-05-15 16:16:28 - INFO - [2026-05-15 16:16:28] PID详细列表: ['3463537', '3463538', '3463539', '3463541', '3463542', '3463543', '3472825']
+2026-05-15 16:16:28 - INFO - [2026-05-15 16:16:28] PostgreSQL相关进程 (7个): ['3463537', '3463538', '3463539', '3463541', '3463542', '3463543', '3472825']
+2026-05-15 16:16:28 - INFO - 查询稳定运行2秒后检测到7个进程
+2026-05-15 16:17:26 - INFO - 工作线程执行了 969 个查询
+2026-05-15 16:17:26 - INFO - Max thread time: 59.79s, Total thread time: 59.79s
+2026-05-15 16:17:26 - INFO - Total execution time for file sift-128-euclidean.csv: 60.02 seconds
+2026-05-15 16:17:26 - INFO - Total queries executed: 969
+2026-05-15 16:17:26 - INFO - 正在终止perf record进程 (PID: 3472971)...
+2026-05-15 16:17:26 - INFO - 发送SIGINT信号到PID: 3472971
+2026-05-15 16:17:27 - INFO - 等待perf进程 3472971 终止... (0秒)
+2026-05-15 16:17:31 - WARNING - perf进程 3472971 未响应SIGINT，尝试使用SIGTERM...
+2026-05-15 16:17:37 - WARNING - perf进程 3472971 仍未终止，使用SIGKILL强制终止...
+2026-05-15 16:17:39 - ERROR - 无法终止perf进程 3472971，可能需要手动清理
+2026-05-15 16:17:39 - INFO - perf record记录已停止
+2026-05-15 16:17:42 - INFO - Successfully parsed 200 function calls
+2026-05-15 16:17:42 - INFO - Run 3/5: 解析了perf record数据
+2026-05-15 16:17:42 - INFO - 分析性能数据：时间窗口 1778832986.212031 到 1778833046.2294312
+2026-05-15 16:17:42 - INFO - mpstat监控已禁用，使用默认CPU数据
+2026-05-15 16:17:42 - INFO - smem监控已禁用，使用默认内存数据
+2026-05-15 16:17:42 - INFO - Performance analysis: avg_total_cpu=0.00%, monitored_cores=0, global_std=0.00%, avg_mem_uss=0.00MB, avg_mem_pss=0.00MB, avg_mem_rss=0.00MB
+2026-05-15 16:17:42 - INFO - 性能数据分析完成：CPU: 0.00%, 内存USS: 0.00MB
+2026-05-15 16:17:42 - INFO - Results saved to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/search_results_20260515_1613.csv
+2026-05-15 16:17:42 - INFO - Readable results saved to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/search_results_20260515_1613_readable.csv
+2026-05-15 16:17:42 - INFO - Result appended to aggregate CSV: /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/aggregate_results.csv
+2026-05-15 16:17:42 - INFO - Result appended and all results saved to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/search_results_20260515_1613.csv
+2026-05-15 16:17:42 - INFO - Run 4/5 for ivfflat index, sift-128-euclidean.csv dataset, concurrency 1
+2026-05-15 16:17:42 - INFO - Run 4/5: 准备性能监控文件，文件 sift-128-euclidean.csv
+2026-05-15 16:17:42 - INFO - 将执行查询循环，固定执行时间为 60 秒
+2026-05-15 16:17:42 - INFO - 使用用户 'qtt' 启动perf record
+2026-05-15 16:17:42 - INFO - Started perf record recording to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/perf_record_ivfflat_1_sift-128-euclidean.csv_20260515_161742.data
+2026-05-15 16:17:42 - INFO - Run 4/5: 在查询开始前启动perf record监控
+2026-05-15 16:17:42 - INFO - 查询线程已启动，等待2秒让查询稳定运行...
+2026-05-15 16:17:42 - INFO - Session parameter set for ivfflat: ivfflat.probes=20
+2026-05-15 16:17:42 - INFO - Prepared query lab2_ann_query_3472815_273259319680_e3940d0c56df4144b1ad5aba539985ae: SELECT id FROM sift_128_euclidean_vec ORDER BY value <-> $1 LIMIT 100
+2026-05-15 16:17:44 - INFO - [2026-05-15 16:17:44] 从/sys/fs/cgroup/pg_limits/cgroup.procs读取到7个进程PID
+2026-05-15 16:17:44 - INFO - [2026-05-15 16:17:44] PID详细列表: ['3463537', '3463538', '3463539', '3463541', '3463542', '3463543', '3472825']
+2026-05-15 16:17:44 - INFO - [2026-05-15 16:17:44] PostgreSQL相关进程 (7个): ['3463537', '3463538', '3463539', '3463541', '3463542', '3463543', '3472825']
+2026-05-15 16:17:44 - INFO - 查询稳定运行2秒后检测到7个进程
+2026-05-15 16:18:42 - INFO - 工作线程执行了 970 个查询
+2026-05-15 16:18:42 - INFO - Max thread time: 59.81s, Total thread time: 59.81s
+2026-05-15 16:18:42 - INFO - Total execution time for file sift-128-euclidean.csv: 60.04 seconds
+2026-05-15 16:18:42 - INFO - Total queries executed: 970
+2026-05-15 16:18:42 - INFO - 正在终止perf record进程 (PID: 3473009)...
+2026-05-15 16:18:42 - INFO - 发送SIGINT信号到PID: 3473009
+2026-05-15 16:18:44 - INFO - 等待perf进程 3473009 终止... (0秒)
+2026-05-15 16:18:48 - WARNING - perf进程 3473009 未响应SIGINT，尝试使用SIGTERM...
+2026-05-15 16:18:53 - WARNING - perf进程 3473009 仍未终止，使用SIGKILL强制终止...
+2026-05-15 16:18:55 - ERROR - 无法终止perf进程 3473009，可能需要手动清理
+2026-05-15 16:18:55 - INFO - perf record记录已停止
+2026-05-15 16:18:59 - INFO - Successfully parsed 200 function calls
+2026-05-15 16:18:59 - INFO - Run 4/5: 解析了perf record数据
+2026-05-15 16:18:59 - INFO - 分析性能数据：时间窗口 1778833062.8095145 到 1778833122.8489678
+2026-05-15 16:18:59 - INFO - mpstat监控已禁用，使用默认CPU数据
+2026-05-15 16:18:59 - INFO - smem监控已禁用，使用默认内存数据
+2026-05-15 16:18:59 - INFO - Performance analysis: avg_total_cpu=0.00%, monitored_cores=0, global_std=0.00%, avg_mem_uss=0.00MB, avg_mem_pss=0.00MB, avg_mem_rss=0.00MB
+2026-05-15 16:18:59 - INFO - 性能数据分析完成：CPU: 0.00%, 内存USS: 0.00MB
+2026-05-15 16:18:59 - INFO - Results saved to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/search_results_20260515_1613.csv
+2026-05-15 16:18:59 - INFO - Readable results saved to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/search_results_20260515_1613_readable.csv
+2026-05-15 16:18:59 - INFO - Result appended to aggregate CSV: /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/aggregate_results.csv
+2026-05-15 16:18:59 - INFO - Result appended and all results saved to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/search_results_20260515_1613.csv
+2026-05-15 16:18:59 - INFO - Run 5/5 for ivfflat index, sift-128-euclidean.csv dataset, concurrency 1
+2026-05-15 16:18:59 - INFO - Run 5/5: 准备性能监控文件，文件 sift-128-euclidean.csv
+2026-05-15 16:18:59 - INFO - 将执行查询循环，固定执行时间为 60 秒
+2026-05-15 16:18:59 - INFO - 使用用户 'qtt' 启动perf record
+2026-05-15 16:18:59 - INFO - Started perf record recording to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/perf_record_ivfflat_1_sift-128-euclidean.csv_20260515_161859.data
+2026-05-15 16:18:59 - INFO - Run 5/5: 在查询开始前启动perf record监控
+2026-05-15 16:18:59 - INFO - 查询线程已启动，等待2秒让查询稳定运行...
+2026-05-15 16:18:59 - INFO - Session parameter set for ivfflat: ivfflat.probes=20
+2026-05-15 16:18:59 - INFO - Prepared query lab2_ann_query_3472815_273259319680_af56684adb84453d984ee008cdc62939: SELECT id FROM sift_128_euclidean_vec ORDER BY value <-> $1 LIMIT 100
+2026-05-15 16:19:01 - INFO - [2026-05-15 16:19:01] 从/sys/fs/cgroup/pg_limits/cgroup.procs读取到7个进程PID
+2026-05-15 16:19:01 - INFO - [2026-05-15 16:19:01] PID详细列表: ['3463537', '3463538', '3463539', '3463541', '3463542', '3463543', '3472825']
+2026-05-15 16:19:01 - INFO - [2026-05-15 16:19:01] PostgreSQL相关进程 (7个): ['3463537', '3463538', '3463539', '3463541', '3463542', '3463543', '3472825']
+2026-05-15 16:19:01 - INFO - 查询稳定运行2秒后检测到7个进程
+2026-05-15 16:19:59 - INFO - 工作线程执行了 967 个查询
+2026-05-15 16:19:59 - INFO - Max thread time: 59.81s, Total thread time: 59.81s
+2026-05-15 16:19:59 - INFO - Total execution time for file sift-128-euclidean.csv: 60.04 seconds
+2026-05-15 16:19:59 - INFO - Total queries executed: 967
+2026-05-15 16:19:59 - INFO - 正在终止perf record进程 (PID: 3473042)...
+2026-05-15 16:19:59 - INFO - 发送SIGINT信号到PID: 3473042
+2026-05-15 16:20:00 - INFO - 等待perf进程 3473042 终止... (0秒)
+2026-05-15 16:20:05 - WARNING - perf进程 3473042 未响应SIGINT，尝试使用SIGTERM...
+2026-05-15 16:20:10 - WARNING - perf进程 3473042 仍未终止，使用SIGKILL强制终止...
+2026-05-15 16:20:12 - ERROR - 无法终止perf进程 3473042，可能需要手动清理
+2026-05-15 16:20:12 - INFO - perf record记录已停止
+2026-05-15 16:20:15 - INFO - Successfully parsed 200 function calls
+2026-05-15 16:20:15 - INFO - Run 5/5: 解析了perf record数据
+2026-05-15 16:20:15 - INFO - 分析性能数据：时间窗口 1778833139.4349017 到 1778833199.4774928
+2026-05-15 16:20:15 - INFO - mpstat监控已禁用，使用默认CPU数据
+2026-05-15 16:20:15 - INFO - smem监控已禁用，使用默认内存数据
+2026-05-15 16:20:15 - INFO - Performance analysis: avg_total_cpu=0.00%, monitored_cores=0, global_std=0.00%, avg_mem_uss=0.00MB, avg_mem_pss=0.00MB, avg_mem_rss=0.00MB
+2026-05-15 16:20:15 - INFO - 性能数据分析完成：CPU: 0.00%, 内存USS: 0.00MB
+2026-05-15 16:20:15 - INFO - Results saved to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/search_results_20260515_1613.csv
+2026-05-15 16:20:15 - INFO - Readable results saved to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/search_results_20260515_1613_readable.csv
+2026-05-15 16:20:16 - INFO - Result appended to aggregate CSV: /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/aggregate_results.csv
+2026-05-15 16:20:16 - INFO - Result appended and all results saved to /home/qtt/worksapces/lab1/chapter3_physical_sift_full_20260515_110156/query_perf_record_SIFT_ivfflat_c1/search_results_20260515_1613.csv
+2026-05-15 16:20:16 - INFO - 停止性能监控...
+2026-05-15 16:20:16 - INFO - Database connection pool closed.
+2026-05-15 16:20:16 - INFO - 所有结果已在执行过程中通过append_result保存，无需重复保存。
+2026-05-15 16:20:16 - INFO - Search application completed successfully.

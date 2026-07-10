@@ -1,0 +1,105 @@
+/*
+ * Lab2 finetuning scalar/RVV function pair.
+ * Sequence: 0050
+ * Dataset record id: seed_059_codenet_snippet_c703bc19a700a465
+ * sample_id: seed_059_codenet_snippet_c703bc19a700a465
+ * split: train
+ * source: project_codenet_fp16_reverse_last300_seed_dir
+ * source_origin: project_codenet_cpp1000_fp16acc32_seed_files_reverse_last300
+ * profile_bucket: 
+ *
+ * The scalar implementation is kept in a disabled block so this file
+ * can still be opened or compiled with only the active RVV function visible.
+ */
+
+#include <stddef.h>
+#include <stdint.h>
+#include <stdbool.h>
+#include <math.h>
+#include <riscv_vector.h>
+
+/* ===== Scalar function from the prompt ===== */
+#if 0
+int seed_fn_059_codenet_snip(int n, const _Float16 *restrict t, const _Float16 *restrict v, float *restrict lim, int lim_len) {
+    int nowt = 0;
+    for (int i = 0; i < n; ++i) {
+        float nowv = (float)v[i];
+        for (int j = 0; j <= nowt; ++j) {
+            int idx = nowt - j;
+            if (idx >= 0 && idx < lim_len && lim[idx] > nowv) {
+                lim[idx] = nowv;
+            }
+            nowv += 0.5f;
+        }
+        int ti2 = (int)((float)t[i] * 2.0f);
+        for (int j = nowt; j <= nowt + ti2; ++j) {
+            if (j >= 0 && j < lim_len) {
+                float vi = (float)v[i];
+                if (lim[j] > vi) {
+                    lim[j] = vi;
+                }
+            }
+        }
+        nowt += ti2;
+    }
+    return nowt;
+}
+#endif
+
+/* ===== RVV optimized function from the dataset response ===== */
+int seed_fn_059_codenet_snip(int n, const _Float16 *restrict t, const _Float16 *restrict v, float *restrict lim, int lim_len) {
+    int nowt = 0;
+    for (int i = 0; i < n; ++i) {
+        float vi = (float)v[i];
+        if (nowt >= 0 && lim_len > 0) {
+            int idx_max = nowt;
+            if (idx_max >= lim_len) {
+                idx_max = lim_len - 1;
+            }
+            if (idx_max >= 0) {
+                float base = vi + 0.5f * (float)nowt;
+                int idx = 0;
+                while (idx <= idx_max) {
+                    int remaining = idx_max - idx + 1;
+                    size_t vl = __riscv_vsetvl_e32m8((size_t)remaining);
+                    vfloat32m8_t vlim = __riscv_vle32_v_f32m8(lim + idx, vl);
+
+                    vuint32m8_t vid = __riscv_vid_v_u32m8(vl);
+                    vid = __riscv_vadd_vx_u32m8(vid, (uint32_t)idx, vl);
+                    vfloat32m8_t fidx = __riscv_vfcvt_f_xu_v_f32m8(vid, vl);
+                    vfloat32m8_t scaled = __riscv_vfmul_vf_f32m8(fidx, 0.5f, vl);
+                    vfloat32m8_t vcand = __riscv_vfrsub_vf_f32m8(scaled, base, vl);
+
+                    vbool4_t m = __riscv_vmfgt_vv_f32m8_b4(vlim, vcand, vl);
+                    __riscv_vse32_v_f32m8_m(m, lim + idx, vcand, vl);
+                    idx += (int)vl;
+                }
+            }
+        }
+        int ti2 = (int)((float)t[i] * 2.0f);
+        if (ti2 >= 0 && lim_len > 0) {
+            int j = nowt;
+            int j_end = nowt + ti2;
+            if (j < 0) {
+                j = 0;
+            }
+            if (j_end >= lim_len) {
+                j_end = lim_len - 1;
+            }
+            if (j <= j_end) {
+                int count = j_end - j + 1;
+                while (count > 0) {
+                    size_t vl = __riscv_vsetvl_e32m8((size_t)count);
+                    vfloat32m8_t vlim = __riscv_vle32_v_f32m8(lim + j, vl);
+                    vbool4_t m = __riscv_vmfgt_vf_f32m8_b4(vlim, vi, vl);
+                    vfloat32m8_t vvi = __riscv_vfmv_v_f_f32m8(vi, vl);
+                    __riscv_vse32_v_f32m8_m(m, lim + j, vvi, vl);
+                    j += (int)vl;
+                    count -= (int)vl;
+                }
+            }
+        }
+        nowt += ti2;
+    }
+    return nowt;
+}

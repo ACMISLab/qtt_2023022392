@@ -1,0 +1,4 @@
+2026-04-04 15:40:02 [INFO] __main__: session log file: logs\session_20260404_154002_59824.log
+2026-04-04 15:40:02 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\prompts\templates
+2026-04-04 15:40:02 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-04-04 15:40:02 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 7 个模板

@@ -1,0 +1,45 @@
+2026-03-27 15:14:49 [INFO] __main__: session log file: logs\session_20260327_151449_20164.log
+2026-03-27 15:14:49 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\prompts\templates
+2026-03-27 15:14:49 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-03-27 15:14:49 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 6 个模板
+2026-03-27 15:14:49 [INFO] llm.client: LLM提供商初始化成功: rvv_sft_final_mixed_unique_v1_20260319
+2026-03-27 15:14:49 [INFO] shared.directory_manager.llm: LLM目录管理器初始化完成，日志目录: results\llm\data_logs
+2026-03-27 15:14:49 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\prompts\templates
+2026-03-27 15:14:49 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-03-27 15:14:49 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 6 个模板
+2026-03-27 15:14:49 [INFO] knowledge.vec_opt.mapping_engine: 映射规则加载完成: C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\knowledge\vec_opt\data\mapping_rules.json (规则数=11)
+2026-03-27 15:14:49 [INFO] remote.ssh_executor: SSH执行器初始化完成，会话ID: 55d69009
+2026-03-27 15:14:49 [INFO] remote.ssh_executor: 远程服务器: root@172.19.101.29
+2026-03-27 15:14:49 [INFO] remote.ssh_executor: 远程工作目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_55d69009
+2026-03-27 15:14:49 [INFO] remote.ssh_executor: 测试SSH连接...
+2026-03-27 15:14:49 [INFO] remote.ssh_executor: SSH连接测试成功
+2026-03-27 15:14:49 [INFO] remote.ssh_executor: 设置远程工作环境: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_55d69009
+2026-03-27 15:14:50 [INFO] remote.ssh_executor: 远程工作环境设置完成
+2026-03-27 15:14:50 [INFO] remote.ssh_executor: 远程执行管理器初始化成功
+2026-03-27 15:14:50 [INFO] info.compiler_manager: [COMPILER_MANAGER] 远程执行模式已启用
+2026-03-27 15:14:50 [INFO] info.compiler_manager: 初始化编译器管理器...
+2026-03-27 15:14:50 [INFO] info.compiler_manager: 发现远程可用编译器: gcc (gcc (Bianbu 14.2.0-4ubuntu2~24.04bb1) 14.2.0)
+2026-03-27 15:14:51 [INFO] info.compiler_manager: 发现远程可用编译器: g++ (g++ (Bianbu 14.2.0-4ubuntu2~24.04bb1) 14.2.0)
+2026-03-27 15:14:51 [INFO] info.compiler_manager: 发现远程可用编译器: clang (Bianbu clang version 18.1.8 (11bb4))
+2026-03-27 15:14:52 [INFO] info.compiler_manager: 发现远程可用编译器: clang++ (Bianbu clang version 18.1.8 (11bb4))
+2026-03-27 15:14:52 [INFO] info.compiler_manager: 发现 4 个可用编译器
+2026-03-27 15:14:52 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 初始化完成
+2026-03-27 15:14:52 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 初始化完成
+2026-03-27 15:14:52 [ERROR] __main__: pipeline exception: function not found in pgvector source: HalfvecL2SquaredDistanceDefault,HalfvecInnerProductDefault,HalfvecL2Normalize
+Traceback (most recent call last):
+  File "C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\main.py", line 796, in _run_pipeline_from_suite
+    source_path, harness_code, tmp_dir = _resolve_suite_run_inputs(args, orchestrator.config_manager)
+  File "C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\main.py", line 676, in _resolve_suite_run_inputs
+    tu = _analysis_tu_for_pgvector_function(function_name)
+  File "C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\main.py", line 642, in _analysis_tu_for_pgvector_function
+    function_closure = _collect_pgvector_function_closure(function_name, src, hdr)
+  File "C:\workspace\pgpostgres\pgvector-0.8.0\rvv_vectorization_assistant\main.py", line 613, in _collect_pgvector_function_closure
+    raise RuntimeError(f"function not found in pgvector source: {function_name}")
+RuntimeError: function not found in pgvector source: HalfvecL2SquaredDistanceDefault,HalfvecInnerProductDefault,HalfvecL2Normalize
+2026-03-27 15:14:52 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_55d69009
+2026-03-27 15:14:53 [INFO] remote.ssh_executor: 清理本地临时目录: C:\Users\30747\AppData\Local\Temp\rvv_ssh_55d69009_anbyffcx
+2026-03-27 15:14:53 [INFO] llm: 正在清理LLMManager资源...
+2026-03-27 15:14:53 [INFO] llm.performance_monitor: 性能监控器定时报告已关闭。
+2026-03-27 15:14:53 [INFO] llm: LLMManager资源清理完成。
+2026-03-27 15:14:53 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_55d69009
+2026-03-27 15:14:53 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_55d69009

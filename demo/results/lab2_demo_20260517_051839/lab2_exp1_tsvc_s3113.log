@@ -1,0 +1,3 @@
+[exp1] running 1 task(s), concurrency=1
+[exp1] 1/1 ok: exp1 TSVC52 s3113 rc=0 rows=0->1 log=C:\workspace\大论文工作复现材料\demo\results\lab2_demo_20260517_051839\logs\exp1\exp1_tsvc52_s3113.log
+[exp1] output -> C:\workspace\大论文工作复现材料\demo\results\lab2_demo_20260517_051839\lab2_tsvc_s3113.csv

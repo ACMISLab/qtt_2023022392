@@ -1,0 +1,17 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 324K of event 'cpu-clock'
+# Event count (approx.): 324822822498
+#
+# Overhead  Command   Shared Object  Symbol                        
+# ........  ........  .............  ..............................
+#
+    47.92%  postgres  vector.so      [.] vector_l2_squared_distance
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#

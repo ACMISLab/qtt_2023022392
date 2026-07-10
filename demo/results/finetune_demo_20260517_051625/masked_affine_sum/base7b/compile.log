@@ -1,0 +1,48 @@
+masked_affine_sum_base7b.c: In function ‘target_masked_affine_sum’:
+masked_affine_sum_base7b.c:69:12: error: implicit declaration of function ‘vfmv_s_f_f32m1’ [-Wimplicit-function-declaration]
+   69 |     vsum = vfmv_s_f_f32m1(0.0f, vsetvl_e32m1(n));
+      |            ^~~~~~~~~~~~~~
+masked_affine_sum_base7b.c:69:33: error: implicit declaration of function ‘vsetvl_e32m1’ [-Wimplicit-function-declaration]
+   69 |     vsum = vfmv_s_f_f32m1(0.0f, vsetvl_e32m1(n));
+      |                                 ^~~~~~~~~~~~
+masked_affine_sum_base7b.c:69:12: error: incompatible types when assigning to type ‘vfloat32m1_t’ from type ‘int’
+   69 |     vsum = vfmv_s_f_f32m1(0.0f, vsetvl_e32m1(n));
+      |            ^~~~~~~~~~~~~~
+masked_affine_sum_base7b.c:72:14: error: implicit declaration of function ‘vle32_v_f32m1’ [-Wimplicit-function-declaration]
+   72 |         vx = vle32_v_f32m1(x + i, vl);
+      |              ^~~~~~~~~~~~~
+masked_affine_sum_base7b.c:72:14: error: incompatible types when assigning to type ‘vfloat32m1_t’ from type ‘int’
+masked_affine_sum_base7b.c:73:18: error: incompatible types when assigning to type ‘vfloat32m1_t’ from type ‘int’
+   73 |         vscale = vle32_v_f32m1(scale + i, vl);
+      |                  ^~~~~~~~~~~~~
+masked_affine_sum_base7b.c:74:17: error: incompatible types when assigning to type ‘vfloat32m1_t’ from type ‘int’
+   74 |         vbias = vle32_v_f32m1(bias + i, vl);
+      |                 ^~~~~~~~~~~~~
+masked_affine_sum_base7b.c:76:14: error: implicit declaration of function ‘vfma_vv_f32m1’ [-Wimplicit-function-declaration]
+   76 |         vy = vfma_vv_f32m1(vx, vscale, vbias, vl);
+      |              ^~~~~~~~~~~~~
+masked_affine_sum_base7b.c:76:14: error: incompatible types when assigning to type ‘vfloat32m1_t’ from type ‘int’
+masked_affine_sum_base7b.c:77:14: error: incompatible types when assigning to type ‘vfloat32m1_t’ from type ‘int’
+   77 |         vz = vfma_vv_f32m1(vy, vy, 0.25f, vl);
+      |              ^~~~~~~~~~~~~
+masked_affine_sum_base7b.c:78:14: error: implicit declaration of function ‘vfsub_vv_f32m1’ [-Wimplicit-function-declaration]
+   78 |         vz = vfsub_vv_f32m1(vz, 0.125f, vl);
+      |              ^~~~~~~~~~~~~~
+masked_affine_sum_base7b.c:78:14: error: incompatible types when assigning to type ‘vfloat32m1_t’ from type ‘int’
+masked_affine_sum_base7b.c:80:22: error: incompatible types when assigning to type ‘vfloat32m1_t’ from type ‘int’
+   80 |         vthreshold = vfmv_s_f_f32m1(threshold, vl);
+      |                      ^~~~~~~~~~~~~~
+masked_affine_sum_base7b.c:81:17: error: implicit declaration of function ‘vcmpgt_vv_v_b32m1’ [-Wimplicit-function-declaration]
+   81 |         vmask = vcmpgt_vv_v_b32m1(vz, vthreshold, vl);
+      |                 ^~~~~~~~~~~~~~~~~
+masked_affine_sum_base7b.c:81:17: error: incompatible types when assigning to type ‘vbool32_t’ from type ‘int’
+masked_affine_sum_base7b.c:82:16: error: implicit declaration of function ‘vfadd_vv_f32m1’ [-Wimplicit-function-declaration]
+   82 |         vsum = vfadd_vv_f32m1(vsum, vz, vmask, vl);
+      |                ^~~~~~~~~~~~~~
+masked_affine_sum_base7b.c:82:16: error: incompatible types when assigning to type ‘vfloat32m1_t’ from type ‘int’
+masked_affine_sum_base7b.c:83:9: error: implicit declaration of function ‘vse32_v_f32m1’ [-Wimplicit-function-declaration]
+   83 |         vse32_v_f32m1(out + i, vz, vmask, vl);
+      |         ^~~~~~~~~~~~~
+masked_affine_sum_base7b.c:85:12: error: implicit declaration of function ‘vfirst_m_f32m1’ [-Wimplicit-function-declaration]
+   85 |     return vfirst_m_f32m1(vsum, vsetvl_e32m1(1));
+      |            ^~~~~~~~~~~~~~

@@ -1,0 +1,4 @@
+- After code/doc changes, update `AGENTS.md` with a dated Recent work bullet and adjust Current focus / Next planned steps when relevant.
+- Run relevant verification for the touched area; commonly `python -m pytest -q tests`, and sometimes `python -m py_compile main.py` or CLI smoke checks such as `python main.py --help` / `--health-check`.
+- Keep artifacts/logs in `results/` and `logs/`; do not paste large logs into AGENTS.md.
+- Keep credentials out of the repository.

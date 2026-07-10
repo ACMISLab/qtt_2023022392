@@ -1,0 +1,38 @@
+2026-05-17 14:06:42 [INFO] __main__: session log file: logs\session_20260517_140642_33132.log
+2026-05-17 14:06:42 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\大论文工作复现材料\lab2\project\rvv_vectorization_assistant\prompts\templates
+2026-05-17 14:06:42 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-05-17 14:06:42 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 7 个模板
+2026-05-17 14:06:44 [INFO] llm.client: LLM提供商初始化成功: RVVCode
+2026-05-17 14:06:44 [INFO] shared.directory_manager.llm: LLM目录管理器初始化完成，日志目录: results\llm\data_logs
+2026-05-17 14:06:44 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\大论文工作复现材料\lab2\project\rvv_vectorization_assistant\prompts\templates
+2026-05-17 14:06:44 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-05-17 14:06:44 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 7 个模板
+2026-05-17 14:06:44 [INFO] knowledge.vec_opt.mapping_engine: 映射规则加载完成: C:\workspace\大论文工作复现材料\lab2\project\rvv_vectorization_assistant\knowledge\vec_opt\data\mapping_rules.json (规则数=11)
+2026-05-17 14:06:44 [INFO] remote.ssh_executor: SSH执行器初始化完成，会话ID: a48ab04c
+2026-05-17 14:06:44 [INFO] remote.ssh_executor: 远程服务器: root@172.19.101.29
+2026-05-17 14:06:44 [INFO] remote.ssh_executor: 远程工作目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_a48ab04c
+2026-05-17 14:06:44 [INFO] remote.ssh_executor: 测试SSH连接...
+2026-05-17 14:06:44 [ERROR] remote.ssh_executor: SSH连接测试失败: Warning: Identity file C:/Users/30747/.ssh/id_rsa_milkv not accessible: Permission denied.
+Warning: Permanently added '172.19.101.29' (ED25519) to the list of known hosts.
+root@172.19.101.29: Permission denied (publickey,password).
+
+2026-05-17 14:06:44 [ERROR] remote.ssh_executor: SSH连接失败，回退到本地执行
+2026-05-17 14:06:44 [WARNING] info.compiler_manager: [COMPILER_MANAGER] 远程执行初始化失败
+2026-05-17 14:06:44 [INFO] info.compiler_manager: 初始化编译器管理器...
+2026-05-17 14:06:44 [WARNING] info.compiler_manager: 未发现任何可用的编译器
+2026-05-17 14:06:44 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 初始化完成
+2026-05-17 14:06:44 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 初始化完成
+2026-05-17 14:06:44 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 开始向量化流程: s123
+2026-05-17 14:06:44 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 执行 ID: vec_20260517_140644_7280
+2026-05-17 14:06:44 [INFO] orchestration.vectorization_executor: [VECTORIZATION_EXECUTOR] 开始分析阶段
+2026-05-17 14:06:44 [INFO] info.compiler_manager: 开始编译文件: C:\Users\30747\AppData\Local\Temp\tsvc_analysis_tu_s123_jchtd2ou\s123_analysis_tu.c
+2026-05-17 14:06:44 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 阶段转换: analysis → error
+2026-05-17 14:06:44 [INFO] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] 结果已保存: vectorization_results\vec_20260517_140644_7280_result.json
+2026-05-17 14:06:44 [ERROR] orchestration.vectorization_orchestrator: [VECTORIZATION_ORCHESTRATOR] vectorization failed: 阶段 analysis 失败: 编译失败: 没有可用的编译器
+2026-05-17 14:06:44 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_a48ab04c
+2026-05-17 14:06:44 [INFO] remote.ssh_executor: 清理本地临时目录: C:\Users\30747\AppData\Local\Temp\rvv_ssh_a48ab04c_7j_m11gp
+2026-05-17 14:06:44 [INFO] llm: 正在清理LLMManager资源...
+2026-05-17 14:06:44 [INFO] llm.performance_monitor: 性能监控器定时报告已关闭。
+2026-05-17 14:06:44 [INFO] llm: LLMManager资源清理完成。
+2026-05-17 14:06:44 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_a48ab04c
+2026-05-17 14:06:45 [INFO] remote.ssh_executor: 清理远程临时目录: /home/qtt/workspaces/rvv_intrinsics_optimizer/temp/session_a48ab04c

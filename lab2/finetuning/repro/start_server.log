@@ -1,0 +1,13 @@
+nohup: ignoring input
+started rvv_sft_final_mixed_unique_v1_20260319
+pid=1882976
+model_path=/root/dpo_data/repro_rvv_sft_final_mixed_unique_v1_20260319_bundle/rvv_sft_final_mixed_unique_v1_20260319/merged
+cuda_visible_devices=0,1
+tensor_parallel_size=2
+base_url=http://10.233.111.21:8000/v1
+served_model_name=rvv_sft_final_mixed_unique_v1_20260319
+default_temperature=0.1
+default_max_new_tokens=8000
+api_key_configured=yes
+log_file=/root/dpo_data/repro_rvv_sft_final_mixed_unique_v1_20260319_bundle/outputs/serve_dual_gpu/logs/rvv_sft_final_mixed_unique_v1_20260319.log
+dual_gpu_openai_server.sh: line 355: unexpected EOF while looking for matching `"'

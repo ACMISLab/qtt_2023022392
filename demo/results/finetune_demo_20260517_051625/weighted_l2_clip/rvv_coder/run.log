@@ -1,0 +1,1 @@
+DEMO_RESULT case=weighted_l2_clip status=pass ref_ns=165127.201 opt_ns=22510.141 speedup=7.335681 checksum_ref=164472 checksum_opt=164472.016 max_abs_error=0.015625

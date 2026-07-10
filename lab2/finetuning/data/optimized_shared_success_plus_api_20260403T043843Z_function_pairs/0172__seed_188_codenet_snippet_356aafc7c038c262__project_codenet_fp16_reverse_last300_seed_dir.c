@@ -1,0 +1,123 @@
+/*
+ * Lab2 finetuning scalar/RVV function pair.
+ * Sequence: 0172
+ * Dataset record id: seed_188_codenet_snippet_356aafc7c038c262
+ * sample_id: seed_188_codenet_snippet_356aafc7c038c262
+ * split: train
+ * source: project_codenet_fp16_reverse_last300_seed_dir
+ * source_origin: project_codenet_cpp1000_fp16acc32_seed_files_reverse_last300
+ * profile_bucket: 
+ *
+ * The scalar implementation is kept in a disabled block so this file
+ * can still be opened or compiled with only the active RVV function visible.
+ */
+
+#include <stddef.h>
+#include <stdint.h>
+#include <stdbool.h>
+#include <math.h>
+#include <riscv_vector.h>
+
+/* ===== Scalar function from the prompt ===== */
+#if 0
+float seed_fn_188_codenet_snip(int N, const _Float16 *restrict heads, float *restrict dp) {
+    int stride = N + 1;
+    for (int j = 0; j <= N; ++j) {
+        dp[j] = 0.0f;
+    }
+    if (N <= 0) {
+        return 0.0f;
+    }
+    float h0 = (float)heads[0];
+    dp[0] = 1.0f - h0;
+    dp[1] = h0;
+    for (int i = 1; i < N; ++i) {
+        float hi = (float)heads[i];
+        for (int j = 0; j <= i + 1; ++j) {
+            if (j == 0) {
+                dp[i * stride + j] = dp[(i - 1) * stride + j] * (1.0f - hi);
+            } else if (j == i + 1) {
+                dp[i * stride + j] = dp[(i - 1) * stride + (j - 1)] * hi;
+            } else {
+                dp[i * stride + j] = dp[(i - 1) * stride + (j - 1)] * hi + dp[(i - 1) * stride + j] * (1.0f - hi);
+            }
+        }
+    }
+    float sum = 0.0f;
+    for (int j = N / 2 + 1; j <= N; ++j) {
+        sum += dp[(N - 1) * stride + j];
+    }
+    return sum;
+}
+#endif
+
+/* ===== RVV optimized function from the dataset response ===== */
+float seed_fn_188_codenet_snip(int N, const _Float16 *restrict heads, float *restrict dp) {
+    if (N < 0) {
+        return 0.0f;
+    }
+
+    int stride = N + 1;
+
+    // dp[0..N] = 0
+    {
+        int j = 0;
+        while (j <= N) {
+            size_t vl = __riscv_vsetvl_e32m4((size_t)(N - j + 1));
+            vfloat32m4_t vz = __riscv_vfmv_v_f_f32m4(0.0f, vl);
+            __riscv_vse32_v_f32m4(dp + j, vz, vl);
+            j += (int)vl;
+        }
+    }
+
+    if (N <= 0) {
+        return 0.0f;
+    }
+
+    float h0 = (float)heads[0];
+    dp[0] = 1.0f - h0;
+    dp[1] = h0;
+
+    for (int i = 1; i < N; ++i) {
+        float hi = (float)heads[i];
+        float lo = 1.0f - hi;
+        const float *prev = dp + (size_t)(i - 1) * (size_t)stride;
+        float *curr = dp + (size_t)i * (size_t)stride;
+
+        curr[0] = prev[0] * lo;
+
+        int j = 1;
+        while (j <= i) {
+            size_t vl = __riscv_vsetvl_e32m4((size_t)(i - j + 1));
+            vfloat32m4_t vprev = __riscv_vle32_v_f32m4(prev + j, vl);
+            vfloat32m4_t vprevm1 = __riscv_vle32_v_f32m4(prev + j - 1, vl);
+            vfloat32m4_t vout = __riscv_vfmul_vf_f32m4(vprev, lo, vl);
+            vout = __riscv_vfmacc_vf_f32m4(vout, hi, vprevm1, vl);
+            __riscv_vse32_v_f32m4(curr + j, vout, vl);
+            j += (int)vl;
+        }
+
+        curr[i + 1] = prev[i] * hi;
+    }
+
+    int start = N / 2 + 1;
+    int count = N - start + 1;
+    const float *row = dp + (size_t)(N - 1) * (size_t)stride + (size_t)start;
+
+    size_t vlmax = __riscv_vsetvl_e32m4((size_t)count);
+    vfloat32m4_t vacc = __riscv_vfmv_v_f_f32m4(0.0f, vlmax);
+
+    int idx = 0;
+    while (idx < count) {
+        size_t vl = __riscv_vsetvl_e32m4((size_t)(count - idx));
+        vfloat32m4_t v = __riscv_vle32_v_f32m4(row + idx, vl);
+        vacc = __riscv_vfadd_vv_f32m4(vacc, v, vl);
+        idx += (int)vl;
+    }
+
+    (void)__riscv_vsetvl_e32m1(1);
+    vfloat32m1_t vzero = __riscv_vfmv_v_f_f32m1(0.0f, 1);
+    size_t vlred = __riscv_vsetvl_e32m4(vlmax);
+    vfloat32m1_t vres = __riscv_vfredosum_vs_f32m4_f32m1(vacc, vzero, vlred);
+    return __riscv_vfmv_f_s_f32m1_f32(vres);
+}

@@ -1,0 +1,51 @@
+timestamp,execution_id,mode,suite,function,app_config,config_json,source_file,results_json,log_file,enable_analysis,enable_performance_test,enable_vecopt_kb,enable_rvv_kb,max_iterations,target_speedup,llm_model,llm_base_url,llm_timeout,llm_max_retries,llm_temperature,llm_max_tokens,llm_top_p,success,final_stage,checksum_match,speedup,perf_gcc_original_time_ns,perf_clang_original_time_ns,perf_gcc_optimized_time_ns,perf_clang_optimized_time_ns,perf_not_met,iteration_count,total_execution_time,error_message,original_function_code,optimized_function_code,run_config_json
+2026-05-17T05:19:45.000245,vec_20260517_051842_4960,suite,tsvc,s3113,C:\workspace\大论文工作复现材料\lab2\project\rvv_vectorization_assistant\config\config.yaml,,TSVC_2\nonvec\s3113.c,vectorization_results\vec_20260517_051842_4960_result.json,logs\session_20260517_051839_54452.log,True,True,True,True,10,1.2,RVVCode,http://210.40.16.205:37619/v1,300,5,0.1,8000,0.95,True,completed,True,10.87937823834197,10498600,12076000,965000,1077400,False,0,62.39442992210388,,"real_t s3113(struct args_t * func_args)
+{
+
+//    reductions
+//    maximum of absolute value
+
+    initialise_arrays(__func__);
+    gettimeofday(&func_args->t1, NULL);
+
+    real_t max;
+    for (int nl = 0; nl < iterations*4; nl++) {
+        max = ABS(a[0]);
+        for (int i = 0; i < LEN_1D; i++) {
+            if ((ABS(a[i])) > max) {
+                max = ABS(a[i]);
+            }
+        }
+        dummy(a, b, c, d, e, aa, bb, cc, max);
+    }
+
+    gettimeofday(&func_args->t2, NULL);
+    return max;
+}","real_t s3113(struct args_t * func_args)
+{
+    initialise_arrays(__func__);
+    gettimeofday(&func_args->t1, NULL);
+
+    real_t max;
+    for (int nl = 0; nl < iterations * 4; nl++) {
+        size_t vlmax = __riscv_vsetvl_e32m1((size_t)LEN_1D);
+        vfloat32m1_t vmax = __riscv_vfmv_v_f_f32m1(0.0f, vlmax);
+
+        for (int i = 0; i < LEN_1D; ) {
+            size_t vl = __riscv_vsetvl_e32m1((size_t)(LEN_1D - i));
+            vfloat32m1_t va = __riscv_vle32_v_f32m1(a + i, vl);
+            vfloat32m1_t vabs = __riscv_vfabs_v_f32m1(va, vl);
+            vmax = __riscv_vfmax_vv_f32m1(vmax, vabs, vl);
+            i += (int)vl;
+        }
+
+        vfloat32m1_t vinit = __riscv_vfmv_v_f_f32m1(0.0f, vlmax);
+        vfloat32m1_t vred = __riscv_vfredmax_vs_f32m1_f32m1(vmax, vinit, vlmax);
+        max = __riscv_vfmv_f_s_f32m1_f32(vred);
+
+        dummy(a, b, c, d, e, aa, bb, cc, max);
+    }
+
+    gettimeofday(&func_args->t2, NULL);
+    return max;
+}","{""app_config"": ""C:\\workspace\\大论文工作复现材料\\lab2\\project\\rvv_vectorization_assistant\\config\\config.yaml"", ""config_json"": null, ""env"": {""RVV_REQUIRE_RVV_INTRINSICS"": null}, ""function"": ""s3113"", ""knowledge"": {""rvv_intrinsics"": {""enabled"": true}, ""vec_opt"": {""enabled"": true}}, ""llm"": {""base_url"": ""http://210.40.16.205:37619/v1"", ""max_retries"": 5, ""max_tokens"": 8000, ""model"": ""RVVCode"", ""temperature"": 0.1, ""timeout"": 300, ""top_p"": 0.95}, ""mode"": ""suite"", ""output"": null, ""pipeline"": {""checksum_tolerance"": 1e-05, ""max_iterations"": 10, ""performance_hard_gate"": true, ""save_intermediate_results"": true, ""target_speedup"": 1.2, ""timeout_per_stage"": 120}, ""remote_execution"": {""enabled"": true, ""remote_workspace"": ""/home/qtt/workspaces/rvv_intrinsics_optimizer"", ""ssh"": {""connect_timeout"": 30, ""host"": ""172.19.101.29"", ""key_file"": ""C:/Users/30747/.ssh/id_rsa_milkv"", ""port"": 22, ""user"": ""root""}, ""timeout"": 300, ""timeout_multiplier"": 2.0}, ""source"": null, ""suite"": ""tsvc"", ""vectorization"": {""enable_analysis"": true, ""enable_performance_test"": true, ""require_rvv_intrinsics"": true}}"

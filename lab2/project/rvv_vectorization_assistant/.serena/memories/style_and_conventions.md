@@ -1,0 +1,4 @@
+- Prefer minimal, targeted reads/edits; prompt templates live in `prompts/templates/` as TOML with Jinja2 placeholders.
+- Python code uses snake_case, typed/dataclass-style structures in places, and centralized orchestration/prompt management rather than ad hoc prompt strings.
+- AGENTS.md is mandatory project memory: after project-related code/doc changes, add a dated bullet under Recent work and update Current focus/Next planned steps if needed.
+- Do not store secrets in repo files; prefer env vars.

@@ -1,0 +1,10 @@
+2026-05-17 14:06:46 [INFO] __main__: session log file: logs\session_20260517_140646_37552.log
+2026-05-17 14:06:46 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\大论文工作复现材料\lab2\project\rvv_vectorization_assistant\prompts\templates
+2026-05-17 14:06:46 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-05-17 14:06:46 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 7 个模板
+2026-05-17 14:06:46 [INFO] llm.client: LLM提供商初始化成功: RVVCode
+2026-05-17 14:06:46 [INFO] shared.directory_manager.llm: LLM目录管理器初始化完成，日志目录: results\llm\data_logs
+2026-05-17 14:06:46 [INFO] shared.directory_manager.prompts: Prompts目录管理器初始化完成，模板目录: C:\workspace\大论文工作复现材料\lab2\project\rvv_vectorization_assistant\prompts\templates
+2026-05-17 14:06:46 [INFO] prompts.prompt_manager: 开始重新加载提示词模板
+2026-05-17 14:06:46 [INFO] prompts.prompt_manager: 提示词模板重新加载完成，共加载 7 个模板
+2026-05-17 14:06:46 [INFO] knowledge.vec_opt.mapping_engine: 映射规则加载完成: C:\workspace\大论文工作复现材料\lab2\project\rvv_vectorization_assistant\knowledge\vec_opt\data\mapping_rules.json (规则数=11)
